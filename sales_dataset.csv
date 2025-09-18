@@ -1,0 +1,1001 @@
+Date,Product Name,Category,Quantity Sold,Unit Price,Customer ID,Salesperson,Discount Applied (%),Discount Applied
+2024-05-03,Denim Shirt,Shirts,4,95.7,ada68a30-11e1-4f3b-b73a-87ffe997db0c,Wendy Green,29,20.14
+2024-07-02,Linen Shirt,Shirts,7,103.27,204d7282-d624-44e8-b386-82455475c2c3,Amanda Anderson,30,2.55
+2024-04-21,Chinos,Pants,2,86.02,6368b6d8-6e5b-43ce-8c0b-65af7b842d01,Katelyn Dennis,25,7.97
+2024-10-26,Jeans,Pants,10,104.62,fcd5811e-643a-4914-af68-4c8c275007e7,Erica Wright,24,8.94
+2024-03-10,Maxi Dress,Dresses,1,77.21,e03a12e1-c82e-4b15-8fd9-59c518d5cdc2,Lisa Willis,21,21.93
+2024-03-22,Joggers,Pants,3,58.94,21775804-e8a6-4203-b8fd-f12624d0d2b8,Michelle Chapman,7,7.76
+2024-02-09,Summer Dress,Dresses,8,182.96,8f3bbb3b-b88b-4f16-9211-aea8a2bf0684,Donna Myers,24,9.9
+2024-07-21,Evening Gown,Dresses,1,68.79,6057da23-ea35-4e4f-a5ef-d4e6764a249f,Lisa Tran,4,20.86
+2025-01-14,Maxi Dress,Dresses,6,193.96,9bed76db-d484-46ec-ad57-a0b2f4274c4f,Douglas Davis,9,13.39
+2024-12-28,Cocktail Dress,Dresses,10,85.05,e789a3e1-df5d-47a1-9d18-6d332c0cbfb9,Christina Williams,14,11.46
+2024-06-18,Summer Dress,Dresses,6,101.46,e7506af7-1458-4299-a2c5-8619340f255c,Albert Tucker,5,12.14
+2024-11-29,Casual Shirt,Shirts,8,28.99,da6306dc-700f-4da3-8295-d0c6d90ebd7b,David Johnson,19,26.12
+2024-12-24,Jeans,Pants,3,165.33,5a8abaf3-cbdf-437b-a5f4-c8b9b6c4dd79,Savannah Phillips,24,25.13
+2024-09-17,Jeans,Pants,10,57.44,8629dee6-390a-4e76-94e6-3d298a302c4b,Chad Hartman,27,9.83
+2024-07-10,Linen Shirt,Shirts,9,67.72,e9c3beab-3abd-4fc6-88f6-9cd1c13d5b00,Carl Johnson,10,25.29
+2024-09-22,Chinos,Pants,9,130.02,cdf147b2-08be-4201-98b5-fafcb39d759c,Barbara Dominguez,15,27.0
+2024-04-03,Denim Shirt,Shirts,9,58.62,cfd2aba6-5697-490b-9cbc-06f11b661ba6,Kelly Gomez,23,2.18
+2024-12-17,Linen Shirt,Shirts,6,66.13,6ace916c-d57b-4312-b7e0-4d52a52a9d8b,Richard Smith,30,1.19
+2024-09-14,Linen Shirt,Shirts,6,84.57,7d4cc502-74d6-487a-9053-fa079ed927bf,Paula Morris,24,2.94
+2024-05-04,Denim Shirt,Shirts,7,90.42,2ecd8180-ad77-4806-b0c6-f7abfd885c9d,Mrs. Michelle Johnston,9,3.33
+2025-01-21,Casual Shirt,Shirts,2,105.28,3207c1ab-931a-450b-b310-df25e6d039c8,Luis Wong,9,18.91
+2024-07-20,Formal Trousers,Pants,8,144.58,4f8e4786-af02-4106-b146-03839c108b64,Tina Norris,14,1.29
+2024-10-02,Casual Shirt,Shirts,9,111.65,81d1a21a-d832-4f17-a909-3400be5e01a5,David Scott,10,28.89
+2024-08-20,Joggers,Pants,10,100.77,aae885c4-b571-44da-a2e9-9102919b7e7f,Hunter Moore,5,21.34
+2024-03-26,Linen Shirt,Shirts,3,34.82,d272ce36-3d1c-40f0-a50b-3c43cca62f5e,Katherine Weaver,26,11.21
+2024-03-15,Linen Shirt,Shirts,6,108.18,348adf4a-6239-430f-81d2-f97770d78761,Cynthia Brown,17,22.27
+2024-05-03,Evening Gown,Dresses,10,27.87,d1d69d87-ba43-4810-b92d-7ea462ff6501,Kyle Nelson,25,25.15
+2025-01-12,Cocktail Dress,Dresses,3,76.73,a454af55-7be2-4bf8-8e7e-9a149b181cff,Diane Fleming,29,0.2
+2024-05-05,Summer Dress,Dresses,5,87.29,681a69f7-27aa-4c8d-8bbb-2678c1f705f3,Edward Frank,9,23.83
+2024-10-15,Linen Shirt,Shirts,8,50.62,cf78cb97-0931-4bf3-8445-9412eb1ddc2d,Brian Weber,8,6.92
+2024-11-10,Summer Dress,Dresses,5,87.95,914aa920-15cc-4d04-b510-c1704fad51da,Lindsay Jones,7,14.58
+2024-07-17,Jeans,Pants,8,89.4,b8983a37-a021-4cf8-956e-a91204f7ca42,Christy Hendricks,20,25.04
+2025-01-09,Casual Shirt,Shirts,5,120.16,dcd39e10-52ee-4aec-bbc3-f5d2485d840a,Margaret Buchanan,28,26.9
+2024-11-25,Denim Shirt,Shirts,3,113.66,0fe5bc29-9a11-49e2-b757-9778a9c2fa41,Courtney Fletcher,12,11.91
+2024-11-10,Casual Shirt,Shirts,4,49.41,1910c506-a7b7-42a7-9b53-e6dfff639900,Samantha Brooks,13,19.76
+2024-04-19,Maxi Dress,Dresses,8,133.77,06db78f6-fd31-4c6d-adfc-f9feb8e70031,Traci Mckay,23,9.22
+2024-10-11,Summer Dress,Dresses,10,41.5,70764a67-db4c-44cc-be57-08e91550345f,Kevin Harris,11,8.66
+2024-02-26,Linen Shirt,Shirts,10,167.29,46a3e87f-9b6f-4692-aa65-63db0a9a8a60,Jean Price,24,18.45
+2024-04-16,Formal Trousers,Pants,2,77.16,53ced110-4f79-4373-a59c-79888dbda681,Sara Williams,25,3.12
+2025-01-03,Casual Shirt,Shirts,10,102.27,d6d12bdf-be16-4487-9fe2-876d08878242,Cory Aguirre,26,27.59
+2024-12-31,Jeans,Pants,8,60.7,8ac36204-b4b9-4b44-9538-99de27ee913a,Erin Love,18,24.24
+2024-08-20,Cocktail Dress,Dresses,4,145.9,1fa476a1-485d-4cae-a005-d55d1ca40a1c,Ryan Hernandez,4,20.6
+2024-12-24,Evening Gown,Dresses,8,44.52,cf3109f6-fee4-4e68-8638-bb2e2f79fc61,Robert Baker,13,4.57
+2024-03-18,Denim Shirt,Shirts,5,113.82,b69752c2-822d-4f2c-84c7-823d6a8107e8,Dylan White,1,3.57
+2024-10-16,Formal Shirt,Shirts,4,114.42,2fce4c90-cd59-4157-836e-2900030a82ed,Trevor Hinton,2,25.56
+2024-12-01,Linen Shirt,Shirts,8,70.45,7470b789-83b0-4b41-8bcc-7f4dc3fb711b,Melissa Roberts,2,8.97
+2024-05-20,Formal Trousers,Pants,1,61.96,89da919f-04ef-4a1d-8775-e531b112b4de,Sharon Lewis,5,15.98
+2024-03-31,Jeans,Pants,8,142.43,7be9798f-8491-4c26-962b-08d493c4cb3f,Jeffrey Cole,7,24.78
+2024-02-18,Cocktail Dress,Dresses,7,73.55,c82dcf6c-6751-4f49-b4d9-69cab046acb9,Nicholas Downs,6,23.83
+2024-08-19,Chinos,Pants,1,140.16,66a25c2d-de71-4f63-8851-59b4e3463bb1,Michael Lopez,11,13.54
+2024-12-18,Cocktail Dress,Dresses,6,93.06,d20f836f-86aa-412c-82b5-e2bb12d38bcc,Brittany Nelson,30,12.22
+2024-07-11,Maxi Dress,Dresses,9,158.29,87fbdf3f-7a02-4f37-942c-a0f8278a8023,Mark Ibarra,19,14.23
+2024-10-04,Summer Dress,Dresses,2,159.6,592e67e6-06cf-4d4f-91a6-6934386e2ddf,Erica Cruz,16,6.73
+2024-12-13,Cocktail Dress,Dresses,6,31.01,1879094c-6682-4069-bac6-5782c2e2cb03,Jennifer Rosario,21,21.81
+2024-02-11,Casual Shirt,Shirts,1,108.93,2e7b5413-1401-4204-b821-1191de81c079,Jennifer Rios MD,13,6.05
+2024-08-06,Cocktail Dress,Dresses,6,178.52,bf20d46c-9a1b-4a54-ad0b-dd2b1f57032e,James Romero,1,13.15
+2024-04-30,Joggers,Pants,5,32.6,3a14d04a-f86d-4506-8cdf-1d9d091b7594,Gary Barrett,8,11.58
+2024-04-07,Joggers,Pants,1,133.03,679e8a0c-1039-44bb-a232-55da179d5a1d,Austin Ross,28,5.7
+2024-06-05,Formal Trousers,Pants,2,107.9,4c1656d6-b931-47b8-91d9-0833027b8db8,Elizabeth Williams,24,20.3
+2024-09-17,Jeans,Pants,1,91.73,5fe5baa6-651c-444a-b155-1920091a0b63,Kevin Wright,26,28.1
+2024-11-25,Joggers,Pants,3,90.22,77036fa5-be48-4051-ba9f-7103f40dc36b,Kelly Wilkinson,15,26.45
+2024-05-29,Chinos,Pants,3,37.93,8f9a38d5-d750-4a23-ad65-3e5dc9826700,Alyssa Rivera,16,9.67
+2024-09-17,Casual Shirt,Shirts,2,82.42,ff787a59-f5b2-4544-bef8-7022c7942a58,Joseph Brown,6,29.56
+2024-10-12,Evening Gown,Dresses,6,118.8,b2139d7c-8efd-42af-be74-a31dbd0ba0d8,Patricia Martinez,28,17.93
+2024-07-19,Linen Shirt,Shirts,6,116.21,6e38e89c-abbf-4f30-a7f0-9942cad81bad,Bryan Ellis,7,15.02
+2024-06-01,Summer Dress,Dresses,2,148.61,1a108080-a3db-4ea9-8ddf-3caec7432520,James Boyer,11,8.73
+2024-02-04,Joggers,Pants,7,165.75,d18caad8-de28-4cfa-963b-616161a04fd2,Jacob Nelson,5,19.68
+2024-10-10,Formal Trousers,Pants,8,115.81,5c3b6648-d17a-4b64-82b7-69b0741d9a38,Brianna Robinson,1,25.54
+2024-11-11,Chinos,Pants,1,48.16,d6fa7adb-6cac-42a2-ba26-6b2e1dc4b759,Dwayne Burns,11,16.14
+2024-12-13,Casual Shirt,Shirts,6,21.24,ce7865dc-41ca-486c-9e61-f1e7af7ec525,Danielle Young,17,6.77
+2024-09-18,Cocktail Dress,Dresses,7,103.32,c0975fe3-fe69-4631-af80-a75d7933b911,Joshua Scott,25,22.0
+2024-12-04,Linen Shirt,Shirts,5,187.82,a1991da9-a178-4845-a5ff-7c58d2a307ec,Mark Mitchell,24,23.29
+2024-05-15,Chinos,Pants,3,141.31,2026dfa5-2962-476a-a929-d1bf509629a9,Lisa Graham,9,5.52
+2024-05-22,Formal Shirt,Shirts,10,114.61,8afa41b7-648c-4e7d-b4d1-38ff7d2e133b,Cheryl Holt,23,16.36
+2024-06-30,Chinos,Pants,4,197.41,2f53f3a8-294e-4dbe-9183-7b093038b6c0,Brooke Watts,21,20.72
+2024-04-01,Formal Shirt,Shirts,7,183.74,f9be77b3-3e5d-404a-a4a6-c3033e699b17,Michelle Browning,6,15.57
+2024-09-12,Formal Trousers,Pants,3,146.07,b4fa2687-f8ef-4f26-a35b-39055507f789,Kevin Cherry,24,22.7
+2025-01-24,Casual Shirt,Shirts,6,75.04,61640733-4869-41e8-a328-c092526a08e3,Tammy Williams,22,23.1
+2024-09-30,Formal Trousers,Pants,9,114.9,792dd1bd-1609-4b2f-b3a2-477425e6f8a5,Samantha Thompson,1,27.88
+2024-10-08,Joggers,Pants,6,161.27,a28f7bd3-75e6-4fc7-b3cc-3b423c0258a4,Rachel Roberson,15,27.31
+2024-04-11,Formal Shirt,Shirts,4,119.93,230bce78-b20a-4d3b-b86a-7ceb630d01cc,Hannah Price,17,27.85
+2024-05-21,Summer Dress,Dresses,4,173.01,aeb1ec80-53a0-40b6-b3fa-191750de3e70,Jennifer Thompson,27,23.01
+2024-12-28,Casual Shirt,Shirts,7,67.65,940405d2-deaa-481d-b375-6035f98cc748,Desiree Jones,15,22.45
+2024-02-21,Jeans,Pants,8,24.05,c86a4e1a-d7f0-44f8-b475-c16d81624286,Sarah Anderson,14,4.19
+2024-07-29,Jeans,Pants,5,104.75,a3df977f-ab7a-42a8-b08c-6353116a9c6f,Marie Richardson,17,14.86
+2024-11-16,Summer Dress,Dresses,9,168.93,c2028481-731c-497c-88a9-1f138e58dc79,Becky Clark,1,13.19
+2024-09-17,Cocktail Dress,Dresses,8,84.43,5ac3c3bd-e2fa-479c-a6ad-e34b557b6e27,Jessica Miller,19,24.27
+2024-11-21,Denim Shirt,Shirts,2,198.54,d45732c6-192d-45fb-b0e6-ffbf985b965b,Andrea Adams,5,25.07
+2024-04-21,Evening Gown,Dresses,3,147.63,4a46dee5-8589-4558-8db0-37bd0ec195bc,Amanda Brooks,26,12.5
+2024-11-27,Casual Shirt,Shirts,6,55.37,eb7edf47-6e08-4fdc-aed5-169437ba6f7d,Craig Alvarez,24,16.22
+2024-03-26,Joggers,Pants,5,190.37,807737ee-da92-4a83-8abd-2639c99178ff,Andrew Allison,23,15.66
+2024-03-01,Casual Shirt,Shirts,9,92.68,409c8217-1fcc-42aa-a063-6d48c76134e8,Michael Patrick,21,21.8
+2024-02-05,Linen Shirt,Shirts,8,36.67,39188e75-0ffe-4f05-9a12-293eac502830,Linda Cain,9,29.62
+2025-01-22,Cocktail Dress,Dresses,7,143.99,f109c3ca-2f18-48b5-870c-7f837e6fe12a,Devin Sawyer,5,10.45
+2024-07-06,Chinos,Pants,5,129.84,71304cd7-02d6-4ad5-bea4-35fe38838cca,Barbara Lawson,8,26.27
+2024-05-14,Formal Shirt,Shirts,9,191.64,8388ab2f-ded3-4584-98f4-3bbe6aa8b118,Lisa Wilson,25,15.32
+2024-02-29,Joggers,Pants,10,128.85,4932da8c-f3a9-48b8-96b3-dc628f8902ef,Jeffrey Crane,1,18.85
+2024-07-19,Maxi Dress,Dresses,10,55.04,2fb285a2-93a3-4e85-8466-4520e4f9c804,Matthew Rodriguez,26,0.82
+2024-11-02,Chinos,Pants,9,69.89,5a8b81bd-5b4a-4ec0-b3af-ec6436166c39,Kristi Davis,0,23.97
+2024-05-14,Linen Shirt,Shirts,3,184.28,91d83611-894f-4f0f-8239-1a37fa1564e4,Jennifer Bentley,11,24.76
+2024-09-02,Linen Shirt,Shirts,7,134.73,75ded48d-e841-41e6-9eb9-886ee9625f59,Franklin Mendez,27,26.52
+2024-08-28,Joggers,Pants,1,138.83,81060ef6-0070-4185-8b12-0acb50d8748f,Stephanie Simon,7,18.76
+2025-01-09,Jeans,Pants,9,33.69,9f8ebbb3-a149-40a0-93f3-7112d2beb772,Megan Gonzalez,8,5.52
+2024-04-02,Denim Shirt,Shirts,10,65.08,8a266977-5580-46d3-ba4a-7fb0c5218604,Jacob Bishop,19,23.54
+2024-05-18,Formal Trousers,Pants,8,198.85,fccb68fb-bf39-49e7-b499-960d5a0c918c,Walter Lin,21,16.66
+2024-06-08,Casual Shirt,Shirts,9,61.82,3947ba90-aeef-43ff-84d6-f5733e7c51b7,Victoria Schmidt,29,2.49
+2024-06-18,Evening Gown,Dresses,1,170.42,4fcbcce6-c51a-4bf3-913d-02e7227b6825,Traci Wade,14,21.65
+2024-03-19,Formal Shirt,Shirts,10,89.72,fa39f9bd-1478-4976-afb7-76b970342567,Eric Weeks,12,22.88
+2025-01-15,Jeans,Pants,8,50.32,3b7347e0-9915-42de-b975-1d26a9648ac9,Elizabeth Jones,19,18.86
+2024-08-23,Cocktail Dress,Dresses,2,194.75,44373f30-561a-497e-a50b-a95f131732a5,Joseph Herrera,24,0.9
+2024-02-11,Jeans,Pants,8,141.25,77b12116-1bf3-445a-871a-82aad34a82b3,Thomas Giles,14,29.17
+2024-09-26,Linen Shirt,Shirts,6,25.46,63d0deb5-c481-4a48-9e02-5259a035dc33,Daniel Jenkins,18,13.84
+2024-07-11,Jeans,Pants,3,198.38,196772f7-c154-41c1-a32a-5748e6aed4ed,Ashley Powell,22,18.9
+2024-10-02,Jeans,Pants,10,40.48,394f8698-8ef2-4cf4-9e72-206c2c27fff9,Renee Hernandez,28,17.94
+2024-02-11,Evening Gown,Dresses,6,103.68,eea4bf24-5320-4a61-a4d2-62a23a6ba9b1,Warren Williams,20,11.59
+2024-11-18,Jeans,Pants,5,114.37,154a6025-a93e-4c79-89d0-a0b06eba6a03,Jeffery Sanchez,19,2.61
+2024-03-21,Joggers,Pants,3,179.9,8ac256ba-c3aa-4bc3-a130-ce4feece3d1a,Brenda Baker,4,8.82
+2024-03-14,Cocktail Dress,Dresses,7,169.38,4234947d-7147-4a53-960f-611916068628,Melanie Ross,9,20.86
+2024-10-04,Summer Dress,Dresses,6,111.41,5baf17f3-dcd5-4230-a559-4a8a665ec475,Sherri Smith,29,3.35
+2024-11-17,Joggers,Pants,10,124.97,1d12d2a6-dea0-4466-987a-dec6d0826ea2,Teresa Bryant,11,18.67
+2024-12-16,Chinos,Pants,3,149.78,674070a6-2b32-4545-af57-76780d82ec2e,Larry Johnson DVM,1,7.89
+2024-11-15,Chinos,Pants,8,94.03,c705c7a6-c697-4071-b182-e16f1e7b1548,David Smith,28,15.66
+2024-01-30,Joggers,Pants,4,101.16,ae6ec884-a36d-426e-bae6-2834670d5c43,Rebecca Davis,27,11.93
+2024-03-03,Cocktail Dress,Dresses,8,45.17,b2a11d88-baa4-4c6c-a685-7fcda4684e53,Amber Wright,3,20.59
+2024-10-08,Joggers,Pants,2,170.55,32023b4f-341d-4e55-b6c7-917ebce76967,Casey Aguilar,20,17.4
+2024-08-21,Chinos,Pants,2,53.68,b48b59a7-8cc3-4597-a4c1-8689cb3dc127,Henry Crawford,25,23.85
+2024-05-12,Evening Gown,Dresses,4,138.16,42d7dfe2-c78c-48d0-8400-f717a3b2e804,Megan Smith,13,9.94
+2024-06-13,Cocktail Dress,Dresses,10,30.41,b6427686-6eab-4270-8279-158473e52f74,Justin Reed,18,7.9
+2024-10-20,Chinos,Pants,9,130.82,cd870631-63f3-4f9a-9186-e9b10f11a2d2,Kayla Bowen,30,4.87
+2024-04-18,Linen Shirt,Shirts,8,39.97,a905f7d2-d24c-403c-91e0-c0f2d1147a64,Clarence Chapman,18,20.15
+2024-08-06,Casual Shirt,Shirts,9,195.16,7952eb34-a42e-464f-b317-2d56fa7a9576,Sally Baker,21,13.78
+2025-01-13,Formal Shirt,Shirts,5,153.48,e8303715-769d-4ea7-856e-6c2ad5182fae,Gerald Morales,13,6.19
+2024-02-02,Formal Trousers,Pants,6,50.96,e57caeef-b883-4950-94cf-d99513faee03,Mrs. Deanna Fuller,14,0.53
+2024-03-01,Formal Trousers,Pants,1,76.14,13825425-2a67-4310-b603-371b8226db11,Victoria Rodriguez,6,25.78
+2024-09-10,Summer Dress,Dresses,9,35.36,720bfd6f-41c3-4404-99ea-37ca1a5448dd,Robin Howe,30,19.3
+2024-03-04,Formal Trousers,Pants,4,55.79,65034e3c-04a4-4c5b-83b6-7e78ab573d22,Teresa Payne,28,13.28
+2024-03-30,Cocktail Dress,Dresses,10,34.3,89e6deee-c26f-42ae-9077-c30275c30eb8,Tracy Brown,12,25.07
+2024-05-23,Cocktail Dress,Dresses,7,131.07,7666f395-f0bb-4828-9d37-7717a11bf5a8,Kristi Davis,3,26.68
+2024-06-26,Evening Gown,Dresses,3,98.13,b83f497a-cc5b-41a6-985e-338ba36ddf46,Mrs. Breanna Smith,18,19.3
+2024-05-13,Maxi Dress,Dresses,8,134.57,148e7b9a-af6a-4880-b925-4acb30ec84bb,Jeffrey Parks DDS,14,4.15
+2024-02-21,Casual Shirt,Shirts,10,33.06,6760eaa8-5c89-4f45-a5ca-0c03d3341abe,Jordan Holloway,6,19.49
+2024-09-22,Jeans,Pants,3,76.89,c73d93b5-3541-4bf8-a51c-c7f969d73720,Anna Cantu DDS,15,27.6
+2024-10-28,Casual Shirt,Shirts,3,118.08,410fc082-c5d5-44e4-bde2-e3cc52f2f1b0,Justin Figueroa,5,25.75
+2024-05-18,Joggers,Pants,10,76.62,a2e4a0ce-200f-4080-ba1e-efdd4c788c56,Robert Clark,24,23.75
+2025-01-22,Cocktail Dress,Dresses,8,196.68,1b92daff-3434-4b1a-8fe4-4af69ed2d7b9,Dr. Justin Johnson,29,26.89
+2024-10-05,Formal Shirt,Shirts,3,193.25,086ade59-b0e1-4b2d-a74a-2f170843d542,Linda Aguirre,11,15.92
+2024-10-01,Cocktail Dress,Dresses,1,51.41,7af84fac-1d66-46c3-89c2-87bc38ccaa86,Robert Wilson,3,15.4
+2024-10-22,Jeans,Pants,7,33.19,3c3b35dd-d556-45be-a70f-376fd3e0476c,Ryan White,15,14.06
+2024-02-01,Evening Gown,Dresses,4,147.86,1e331dcd-2662-4e7b-85d6-8afb20f37a2a,Thomas Harris,12,6.51
+2024-07-09,Jeans,Pants,9,31.64,cce6529b-86de-4f8c-9cda-a128931317b3,Eric Lewis,11,3.84
+2024-10-27,Jeans,Pants,5,169.64,38ac2dcc-05dd-461c-8dfc-f7fdcfea14c8,Amy Brown,4,26.12
+2024-05-14,Evening Gown,Dresses,4,140.3,9691aaf2-36ae-4b20-89dc-dd2b0bd4745e,Manuel Baird,5,9.26
+2024-06-15,Maxi Dress,Dresses,6,79.74,c64872bb-d408-49d6-baa2-0ce2c484f24e,Andrew Howard,25,22.66
+2024-04-12,Summer Dress,Dresses,5,38.31,1a79ed9f-eaf4-4d8c-876e-15633c01c610,Karina Miranda,30,8.13
+2024-11-29,Cocktail Dress,Dresses,9,84.45,e56f89b5-6793-431d-8705-fb6ccb605112,Kaylee Baker,12,14.65
+2024-08-01,Maxi Dress,Dresses,9,80.99,7fba4c97-1e94-42ed-9836-e28a5642bb44,Franklin Gay,20,3.65
+2024-05-08,Joggers,Pants,7,55.87,06ccdde7-fcb1-45fa-9c30-d75633ce764d,Peter Hanna,14,29.68
+2024-10-15,Chinos,Pants,5,22.0,8a7c25ad-abe9-4b15-bc46-08891e45d24f,Megan Strong,25,11.43
+2025-01-19,Chinos,Pants,7,196.74,d4d87491-a13b-41de-b52d-0ead3b52d761,Catherine Grimes,17,21.25
+2025-01-11,Linen Shirt,Shirts,6,48.11,9e3fa612-359d-43af-a1f3-06b9994ad414,Stephanie Frazier,2,1.85
+2024-07-02,Chinos,Pants,6,134.64,4454cfaf-378d-4a76-a00f-94d04d7dc76a,Heather Gray,1,11.44
+2024-09-15,Cocktail Dress,Dresses,10,177.03,ca5bff89-db01-4e3c-9507-7f3ac83e6b66,Timothy Keith,2,13.67
+2024-06-18,Chinos,Pants,7,119.21,f06bf074-d86a-4684-8afe-e70d4a74f1a9,Joseph Everett,28,21.79
+2024-10-27,Summer Dress,Dresses,5,34.9,367caddc-15c6-47ec-b697-795d5150a681,Curtis Martinez,2,29.59
+2024-12-29,Denim Shirt,Shirts,5,118.7,24c7135b-c6b1-4bbf-bc99-a69891c406df,Richard Watts,13,1.57
+2024-03-27,Evening Gown,Dresses,9,96.96,c6943a42-b2b8-4616-a847-013b4b40bd81,Andrew Parker,12,29.36
+2024-07-10,Jeans,Pants,2,104.64,bb0626a1-a450-45da-a70d-62ca4409dee1,Dominique Harris,0,29.61
+2024-09-06,Summer Dress,Dresses,1,163.98,df6edbff-f734-43fe-87c3-25165bc873c1,Edwin Gonzalez,8,3.42
+2024-07-28,Cocktail Dress,Dresses,10,25.63,45e94463-4312-4404-9022-f8117d4691f6,Maria Morris,11,9.23
+2024-07-22,Joggers,Pants,7,77.82,0633193d-2953-45c0-890e-eb7bf6007bfb,Sean Haas,9,4.96
+2024-11-13,Evening Gown,Dresses,4,168.49,920af691-109a-4268-a78e-55fb3f6b2cf8,Christina James,25,9.24
+2024-11-17,Maxi Dress,Dresses,7,60.81,4a7c6790-f9c8-49dd-9690-d78593d803c4,Jeffrey Perez,9,25.48
+2024-05-05,Evening Gown,Dresses,7,43.62,d67b42e8-dfb3-4377-b3ac-c5db7e808957,Jason Harrison,24,24.0
+2024-04-03,Formal Trousers,Pants,6,27.93,02e1f4c0-b747-4874-ba6c-597f9f6c71b0,Laura Williams,18,5.73
+2024-04-04,Summer Dress,Dresses,8,58.57,54afaca9-99f1-4c85-8608-8589a0408a57,Casey Welch,9,7.42
+2024-04-24,Linen Shirt,Shirts,6,81.68,84f7fcc2-a4e6-4b32-ad16-7054cc574195,John Russo,9,17.53
+2024-02-26,Formal Trousers,Pants,9,61.12,a642772d-0cac-42b9-a5b7-6a16b3ff7038,Olivia Richardson,2,23.22
+2024-04-02,Formal Shirt,Shirts,3,27.06,21095019-39be-46dc-ab69-e63c6b7c135c,Donald Armstrong,16,3.37
+2024-09-24,Formal Shirt,Shirts,4,122.98,26c72220-1d66-4d05-9912-76044ca83d78,Jennifer Christensen,18,23.24
+2024-11-22,Maxi Dress,Dresses,1,88.57,8cfc6029-dc7b-47a5-8d63-3acd6e45388f,Jose Brown,15,19.69
+2025-01-11,Formal Shirt,Shirts,6,86.37,7162322e-8f05-4291-9830-787cb8aed492,Michael Boyer,13,13.28
+2024-04-11,Linen Shirt,Shirts,4,114.63,884fa200-c18c-492e-b57d-143f0fbfd421,Catherine Benson,15,16.69
+2024-06-07,Casual Shirt,Shirts,4,158.39,d61173b6-879e-4d25-80d6-e09ef2c18ce5,Justin Bowman,12,28.59
+2024-11-02,Formal Trousers,Pants,3,35.02,f2ab0b20-fb53-4e33-a52d-f36187626664,Timothy Watson,3,28.6
+2024-12-06,Chinos,Pants,9,84.53,85e185e4-bb45-4184-a1de-db3a0576239f,Raymond Romero,19,17.34
+2024-04-12,Cocktail Dress,Dresses,8,160.29,e451665c-23bb-4803-9c89-a0b153700b72,Andrew Norton,20,5.89
+2024-09-16,Denim Shirt,Shirts,5,151.01,af6798db-f550-4f48-89fb-490bcd243b7d,Melissa Ray,18,17.4
+2024-07-09,Denim Shirt,Shirts,9,145.21,ab7bb8a2-3786-46d2-8172-5cb226b10919,Frederick Mathis,24,27.79
+2025-01-17,Formal Trousers,Pants,8,74.26,b00fe006-2044-46f7-bbe6-1593e75e2502,Holly Brown,20,15.76
+2024-07-07,Jeans,Pants,2,187.52,9c270003-22cf-4ab3-ba8d-351f0256bbfc,Sean Johnson,22,26.0
+2024-05-08,Formal Trousers,Pants,6,129.11,da7db1de-068a-4d30-b99a-2916fbe06da9,Justin Castillo,28,10.6
+2024-03-03,Cocktail Dress,Dresses,6,126.39,69ab5f8b-fa71-4516-a15e-2b1540a3bea0,Stephanie Burke,18,10.11
+2025-01-01,Chinos,Pants,2,158.68,2540930a-a818-435d-a80a-08b2e470732a,Samantha Gonzalez,30,14.85
+2024-04-05,Jeans,Pants,4,122.71,c563e8a7-5c6b-43e8-a7f7-3efbeb9a478c,Stephanie Parker,5,17.47
+2024-06-10,Chinos,Pants,2,85.81,eb7a354b-824b-4b79-89eb-0ec934249d59,Robert Wheeler,30,8.39
+2024-07-01,Formal Shirt,Shirts,3,35.5,619a1eed-0d6d-4dde-9999-477cc6011027,Richard Davis,16,4.47
+2025-01-18,Formal Trousers,Pants,10,100.86,519666de-e591-47be-bd50-3b644fa7d45b,Julie Le,7,29.97
+2024-05-10,Chinos,Pants,6,86.07,a1bfffe9-67ae-4158-a4e0-7c739339dccb,Joshua Lee,20,0.78
+2024-12-26,Casual Shirt,Shirts,3,60.45,8ac483eb-7bdf-4b1c-9e0c-7191b69977b9,Steven Pace,15,8.81
+2025-01-25,Linen Shirt,Shirts,10,184.49,266d1c57-5f19-4338-874e-7a9be5ad1f62,Joshua Forbes,28,18.24
+2024-07-04,Jeans,Pants,8,181.81,6c4d4d01-7159-4c18-b0de-6d0b6da5075c,Heather Meyer,11,18.68
+2024-06-28,Denim Shirt,Shirts,8,158.57,4ec2a8aa-1647-4627-a731-2e66fca77432,Aimee Travis,6,22.01
+2024-08-08,Chinos,Pants,1,93.52,04059019-a232-4f29-a51c-ee19f7b1f4ac,Randall Collins,28,6.51
+2024-11-02,Casual Shirt,Shirts,8,21.02,a7c27901-79c5-45da-bed5-eacd9206fdfa,Zoe Soto,0,17.68
+2024-08-12,Joggers,Pants,5,72.97,376ad28e-860d-408a-85a7-01e1dae2730d,Michael Short,26,1.99
+2024-11-23,Cocktail Dress,Dresses,8,142.47,45180d0a-9a91-4f46-8fff-efb4f52ae12f,Daniel Jones,16,25.68
+2024-04-25,Evening Gown,Dresses,9,50.04,5c99af71-36b7-4883-8427-a7a4172a58d1,Justin Richardson,21,8.4
+2024-05-08,Maxi Dress,Dresses,9,95.66,5d3cecc4-4bb6-48ee-b4cb-c5529ea54dd5,Cheryl Johnson,18,13.67
+2024-10-30,Joggers,Pants,2,53.48,ac91d44a-27e5-48e7-b368-533805a0a7ec,Thomas Powell,14,18.61
+2024-04-20,Summer Dress,Dresses,1,92.69,790cf35f-eb82-4993-930e-f785e93ebc77,Mark Hardy,20,16.12
+2024-08-17,Summer Dress,Dresses,5,179.43,ad97f11a-b7b6-42fc-9d8e-ef05ec50e2e8,Frances Boyle,9,2.23
+2024-10-13,Maxi Dress,Dresses,6,191.87,3a21e0b4-c073-4323-b7df-d4ea098d3947,Barbara Thompson,5,0.85
+2024-09-05,Denim Shirt,Shirts,7,26.09,f3ebb898-f815-4d1b-915e-540848ca07f8,Kyle Stewart,23,2.39
+2024-10-10,Denim Shirt,Shirts,7,100.67,5259ca8a-306d-4e67-8546-6ec2d52e5224,Dustin Kelly,13,17.36
+2024-02-12,Linen Shirt,Shirts,8,62.73,a97f73a5-53c9-4f2e-92c0-b125b9cd3422,Kayla Rivera,30,23.66
+2024-08-28,Summer Dress,Dresses,6,173.15,fc1cd78c-e1a3-4c1e-aa56-fda2e9261eeb,David Smith,28,22.78
+2024-12-24,Casual Shirt,Shirts,5,87.23,30d9c4f8-19d1-4be7-b25f-6e18dd0fbb5a,Jennifer Walsh,0,29.04
+2024-03-15,Cocktail Dress,Dresses,5,44.29,e06b7acc-5dda-4003-a97c-90a6db4a2c4f,Richard Howard,8,12.76
+2024-03-09,Chinos,Pants,7,157.69,74c09eda-a59a-4fdf-a084-01134b3102d9,Jessica Green,27,13.36
+2024-04-26,Formal Shirt,Shirts,8,175.6,f9afc76a-fa7b-474e-9375-3a8adaf517d4,Susan Martinez,12,3.96
+2024-10-19,Joggers,Pants,4,33.88,b9248218-bbd8-41c4-952b-14c8bf3cf668,Trevor Fry,6,13.96
+2025-01-08,Denim Shirt,Shirts,1,138.31,5c67b8d7-2879-4b69-af90-67132397cebd,Tanya Gordon,5,27.47
+2024-10-12,Linen Shirt,Shirts,5,183.83,3f7784ba-332a-4471-8371-c96d4b426fb6,Robert Moore,2,24.77
+2025-01-23,Casual Shirt,Shirts,5,78.47,a28011cb-af82-48f0-b88e-1e1b44a74a77,Dave Cline,19,25.33
+2024-11-16,Joggers,Pants,3,34.53,e047b1c8-59c6-40db-92e4-f6d6cb5afe56,Bill Lyons,15,5.65
+2024-03-22,Denim Shirt,Shirts,8,152.77,01eae56c-5c2a-471a-bd3f-4b8a5a80c644,Cassie Lawrence,15,21.79
+2024-05-14,Joggers,Pants,10,157.21,156e8782-dec5-4871-b06a-93e647c70484,Robert Simon,14,1.83
+2024-04-15,Summer Dress,Dresses,2,118.92,af1ede86-0afa-484e-a21c-8d732bc4a10b,Gabriel Day,1,12.85
+2024-03-12,Formal Trousers,Pants,10,83.52,9ee67db1-5c26-411f-b0c3-46948aee5ee3,Shawn Mills,5,3.78
+2024-06-02,Denim Shirt,Shirts,1,106.39,b5948fd7-8284-4f10-8414-225bda7173ff,Matthew Hall,15,20.42
+2024-03-18,Summer Dress,Dresses,10,24.66,ada5c393-6f23-41c0-8d62-41336d11eae3,Jennifer Levy,10,29.48
+2024-12-12,Summer Dress,Dresses,1,127.48,89bde741-cbcd-4670-b0ef-3047704a2541,Melissa Johnson,6,29.7
+2024-03-12,Denim Shirt,Shirts,4,184.74,c4814244-6779-4c54-a0f0-496acb33b6a6,Anthony Graham,25,5.43
+2024-02-14,Maxi Dress,Dresses,10,158.19,a8a87e2f-5f6c-41a9-a8cd-09aba0ab04a8,Destiny Watson,6,3.22
+2024-02-19,Formal Trousers,Pants,7,63.39,07c7ed73-abf3-4876-896b-86804721de59,Stephanie Morgan,7,1.58
+2024-12-24,Jeans,Pants,2,42.82,62c799b9-de7e-4b3a-8872-fe83f65b09f1,Jacqueline Shepard,23,14.74
+2024-09-16,Formal Trousers,Pants,8,138.36,1073783c-96d4-4d0f-b2c1-73944b92b0db,Michelle Valdez,13,11.31
+2024-02-10,Formal Shirt,Shirts,9,86.64,20ed8b15-6dcd-4bf4-a283-81367af8d7d1,Elizabeth Tyler,22,18.82
+2025-01-24,Summer Dress,Dresses,7,107.73,9da38cb4-4c4c-4fc6-996e-c1fe0b56e5a1,Chris Lee,26,1.36
+2024-12-06,Formal Trousers,Pants,9,110.48,83cd31c6-d847-47ec-943a-efc7a6adebcc,Theodore Mccall,2,11.4
+2025-01-07,Formal Shirt,Shirts,8,23.62,83c8e1ff-e153-43e8-bf9b-6cf7ef2bda97,Katelyn Mann,10,18.1
+2024-11-19,Linen Shirt,Shirts,5,116.44,9c03c0dd-816c-4478-b063-050c67a0a772,Erin Vance,19,29.28
+2024-04-01,Casual Shirt,Shirts,4,173.44,e425aaf4-7221-41ef-99ee-393b30c0ad5e,Angela Henderson,3,9.92
+2024-08-03,Joggers,Pants,2,128.03,3ec69f55-5049-475b-9aff-3e02e64b8493,Diana Bradford,24,15.96
+2024-06-19,Chinos,Pants,7,66.61,39b3e28b-d648-4ee0-9d77-a0ec4697bce0,Theresa Orr,21,2.46
+2024-10-25,Chinos,Pants,3,148.12,aec8a706-d974-4f3f-9ecf-527496433057,Susan Jones,8,7.55
+2024-06-15,Summer Dress,Dresses,7,137.22,2d0d5dc7-6adc-44d5-9e6d-a3a671b36651,Ryan Tanner,9,28.5
+2024-04-09,Formal Trousers,Pants,9,143.49,c12d9d91-8390-4b29-afcc-55cad1102715,Erik Wilson,11,26.8
+2024-07-23,Formal Shirt,Shirts,10,55.31,32a68ecc-565c-4031-b483-e6ff33b5f286,Thomas Logan,23,22.93
+2024-06-26,Denim Shirt,Shirts,7,44.07,cddccf8c-ccfd-40b0-b5fa-7c2c3b1097c6,Jeffrey Butler,0,6.64
+2024-08-25,Formal Shirt,Shirts,4,44.79,9afd1959-a6ce-427f-ad54-b5fbffde9fac,Dakota Thomas,29,18.79
+2024-08-11,Jeans,Pants,3,137.64,4ef2d003-21d8-4b96-92f8-b03c946b448f,Kimberly Griffin,18,20.1
+2024-02-26,Maxi Dress,Dresses,9,186.87,b907ca80-f541-4f98-800f-eb62e0bbaf91,Jeanne Hill,25,21.79
+2024-04-20,Cocktail Dress,Dresses,5,109.4,7b6bd328-26c4-40aa-a474-1871f4584a01,Heather Erickson,3,3.29
+2024-11-27,Joggers,Pants,7,48.98,ed89fc7c-709e-4189-8e73-c9722cf2f626,Donald Hall,25,23.1
+2024-07-04,Denim Shirt,Shirts,8,158.47,a06e8cd7-d4d2-4b8c-989f-63086728c6a8,Scott Williams,29,13.62
+2024-04-01,Chinos,Pants,1,97.72,ce41be7e-1222-4187-8c05-dad152f0c94d,Thomas Macias,18,27.56
+2024-12-30,Evening Gown,Dresses,4,62.0,8de43099-06ab-44f2-be63-345341aa44a8,Patricia Morrison,30,9.0
+2024-12-14,Denim Shirt,Shirts,10,168.8,515709d9-d1fd-43d2-99da-d0f0ce9af4ed,Russell Young,10,9.46
+2024-04-24,Jeans,Pants,9,164.56,58d89e3e-bf26-4b7c-b2c5-36e9b3c48812,William Greene,0,20.88
+2024-09-17,Joggers,Pants,8,98.49,7202747c-d5ea-4fbf-8ebd-82b37f3ab4f2,Debra Moore,12,17.06
+2024-11-05,Denim Shirt,Shirts,3,147.74,73dd80f9-e990-4ba8-adcb-36b4e09b55d9,John Cook,29,4.93
+2024-07-22,Evening Gown,Dresses,7,93.04,73e5bfc4-32cc-4427-ab2d-ddc35278b29d,Renee Chase,12,8.54
+2024-05-10,Denim Shirt,Shirts,8,57.19,d64b6c9a-f883-47f8-aea0-c2af998886fa,Cynthia Howe,21,24.02
+2024-10-15,Evening Gown,Dresses,2,181.36,eef8902c-7517-4daa-8bbf-4a9626073512,Valerie Brown,14,0.49
+2024-12-07,Joggers,Pants,7,46.28,6f024516-8c81-48dd-95e8-17ac0565c8e6,Catherine Anderson,26,26.27
+2024-05-04,Summer Dress,Dresses,2,32.32,15527540-48a0-4901-be80-496a6c9c7126,Thomas Graves,28,3.39
+2024-05-21,Formal Shirt,Shirts,2,24.14,69b40ddf-f793-4d62-8b13-46de845c81b0,Matthew Edwards DDS,9,29.39
+2024-02-18,Evening Gown,Dresses,7,109.38,5fdfec73-7da7-4b79-8983-50c3ed8d478c,Christine Hernandez,6,16.66
+2024-04-12,Cocktail Dress,Dresses,6,34.23,4f4de9d8-06a6-4f0f-b4d0-de37209c9a36,Tracy Luna,29,1.13
+2024-12-24,Formal Shirt,Shirts,8,111.31,8a2c5013-3221-4979-bed4-c92ca549fcfa,Mark Snyder,18,20.18
+2024-05-30,Jeans,Pants,9,169.43,f6f43684-eead-4c65-9158-9baba717bc29,Tabitha Knight,0,21.01
+2024-11-05,Casual Shirt,Shirts,7,198.87,ffb17684-fffa-458f-b9bf-a466194284dd,Melissa Vaughn,22,22.61
+2024-07-23,Linen Shirt,Shirts,4,62.64,760c4a15-8be8-4cd1-9d1b-01bc041d8ac7,Robert Stewart,18,27.19
+2024-09-17,Maxi Dress,Dresses,2,73.96,451accb4-8c69-4b50-9ce3-b989790cf7fb,Shane Coleman,9,19.02
+2024-09-26,Maxi Dress,Dresses,8,193.85,e4bb01a0-625a-4056-b8a3-14ca0f4b3343,Samuel Austin,11,11.66
+2024-03-23,Cocktail Dress,Dresses,6,26.63,3a9fec6e-1a02-4679-aa99-8e19f77a0c02,Lisa Carson,7,9.49
+2024-07-23,Formal Trousers,Pants,5,55.44,0a3a9c3e-218a-4252-96fe-2f096701d6e0,James Nixon,17,7.54
+2024-12-08,Formal Trousers,Pants,6,29.58,62166bd7-5c3c-40dc-935c-03ce896fefa8,Jamie Colon,1,16.76
+2024-11-02,Jeans,Pants,10,87.98,57905a34-010f-48bc-9c17-58ca8725e5e0,William Hudson,12,23.35
+2024-01-29,Maxi Dress,Dresses,6,154.4,78be94e6-3629-4641-91f7-204f2d0c14fe,Jason Henderson,5,27.22
+2024-08-07,Casual Shirt,Shirts,1,20.48,5fbdd132-26ad-46ef-93b4-dd2b6337f05e,Kenneth Johnson,29,24.99
+2024-08-29,Evening Gown,Dresses,10,167.36,1c4546a5-2f1d-4766-9912-75bf30efd3b9,Amanda Brooks,8,9.6
+2024-09-30,Formal Shirt,Shirts,5,129.59,cd0c7968-0d7f-420c-97cd-a55c1897324b,Adam Hamilton,17,25.61
+2024-10-14,Casual Shirt,Shirts,5,198.11,b95253dc-6944-4d9f-9ca9-17f086aa9bc9,Tiffany Barnett,26,13.62
+2024-07-16,Joggers,Pants,2,21.23,8722a458-c9cb-4315-adea-1c61c3a42beb,James Baker,18,24.91
+2024-06-27,Denim Shirt,Shirts,7,37.8,f6e002f8-298c-4f20-be4a-6e88d18439f9,Raven Mays,5,27.35
+2024-05-28,Jeans,Pants,6,155.64,e56180e5-a2b1-44b4-9663-237103a0d0ea,John Gray,6,0.09
+2024-06-05,Maxi Dress,Dresses,5,99.8,d106a2ee-1cb8-46e6-b84c-c8a1cfa87931,Christy Edwards,26,6.57
+2024-04-13,Denim Shirt,Shirts,3,136.02,15b30991-5ef3-481e-8f65-d7651a52b7bd,David Butler,4,3.44
+2024-12-09,Summer Dress,Dresses,5,150.28,b759b99a-1524-4cb2-b360-06c621177efc,Jessica Andrews,18,29.69
+2024-03-22,Casual Shirt,Shirts,2,46.53,c0db1bd6-ca29-4752-84b5-c819ea2cc983,Emily Bailey,4,24.4
+2024-07-28,Chinos,Pants,3,72.82,757085cd-bc5e-458b-870d-8b6b4c6e58da,Nicole Lee,7,15.56
+2024-11-25,Chinos,Pants,4,39.46,6d7ed080-1e2e-4150-92ee-a7f4441c1a52,Mrs. Melissa Smith,2,1.43
+2024-03-07,Chinos,Pants,7,163.16,c84c27c1-6968-4b82-8089-50790fa276f0,Angelica Richards,9,1.98
+2024-12-26,Casual Shirt,Shirts,4,96.32,cc84734f-9c81-41ec-840a-c6f22bc2619d,Mia Cross,2,12.92
+2024-09-05,Denim Shirt,Shirts,4,74.04,872f50b0-2e6b-4004-abfd-f375e6fc7117,Mr. Derrick White MD,28,17.93
+2024-09-22,Formal Shirt,Shirts,6,80.93,af9050e2-24d9-4dea-90d8-f22891977ad3,Tanner Williams,12,29.76
+2024-12-31,Evening Gown,Dresses,3,89.51,289fde3c-a4c5-43f2-8bb3-6bc8d7431d75,Connie Kelley,30,25.13
+2024-06-05,Maxi Dress,Dresses,8,40.76,d0eb5c06-0fd0-4350-916c-d89ed35b5b57,Natalie Scott,3,8.54
+2024-03-28,Cocktail Dress,Dresses,9,91.92,e7b48042-5d1e-4020-a2e6-f09b07254356,Brandon Prince,21,7.45
+2024-05-05,Formal Trousers,Pants,3,111.38,70937bfd-5203-4501-ac55-bb167c629675,Grant Crawford,6,4.35
+2024-12-22,Formal Trousers,Pants,8,97.13,c4fad4f0-006a-49b6-bd0a-522f2ea2d4ea,Timothy Miller,7,2.17
+2024-05-14,Formal Trousers,Pants,8,58.78,40868372-6b5d-4250-84ee-91cf2a0d685a,Mr. Michael Pearson,24,21.67
+2024-09-17,Linen Shirt,Shirts,5,116.71,9b6b0b35-7baf-430e-8781-1503d8539006,Steve Guerrero,22,9.04
+2025-01-16,Cocktail Dress,Dresses,1,162.42,852226c1-fd96-4caf-9ca9-5f19df66a96b,Tracy Johnson,15,21.58
+2024-11-07,Summer Dress,Dresses,8,69.05,1be2b875-3146-4c77-bac9-9ea7a52daab8,David Jenkins,15,26.84
+2024-09-08,Chinos,Pants,9,154.52,e6ef599e-e722-4983-aca3-241f44033b74,David Wilson,25,11.98
+2025-01-04,Evening Gown,Dresses,2,104.98,a3655dc9-a3ff-4fcd-a772-8349c1b9d0ac,Jeremy Lopez,14,18.48
+2024-07-07,Denim Shirt,Shirts,2,73.42,738699a4-fa25-4c19-90cb-1923dd4eb9ee,Mrs. Erin Green,12,19.22
+2025-01-13,Summer Dress,Dresses,8,130.4,9d3c4b38-32bc-4c29-94d0-3d04fd6cca0d,Ariana Wilson,2,29.48
+2024-04-17,Cocktail Dress,Dresses,1,148.55,46587534-707c-4c13-8e96-a5ba47eb5d4e,Sandy Smith,22,24.17
+2024-03-30,Summer Dress,Dresses,4,55.54,2d9f0d2e-1bbd-4539-99ad-a7c502cab40f,Michael Leon,15,5.29
+2024-08-24,Formal Shirt,Shirts,3,128.08,4761c16d-6a67-48c8-9ef4-28b58f633fa1,Reginald Noble,7,28.21
+2024-09-05,Jeans,Pants,4,175.62,0cae1b44-94f6-41fb-b1d5-d1c12b1755c5,Cheyenne Young,13,10.66
+2024-05-11,Formal Trousers,Pants,2,147.44,b8081028-f4d7-4a06-95f5-afbe2864b707,Andre Davis,25,25.07
+2024-08-13,Formal Trousers,Pants,8,155.38,f94de0dc-f398-4a12-9c09-94de16ce1f3e,Nicole Patterson,23,11.55
+2024-10-04,Denim Shirt,Shirts,5,66.45,70531e86-81df-4588-a0c0-5937b681e8f9,Andrea Mays,21,24.63
+2024-11-30,Evening Gown,Dresses,1,143.69,a61dcb18-459b-4082-b8f7-b7f808e64c98,Sherri Harris,18,4.26
+2024-11-21,Formal Trousers,Pants,3,187.9,bcd3fec4-3e09-40e9-8ad5-d0b0cc39cc25,Theresa Boyd,3,10.25
+2024-07-22,Maxi Dress,Dresses,5,49.97,3900119d-4f85-4f0a-89c0-e269dd8374d4,Thomas Clayton,21,18.62
+2024-03-03,Maxi Dress,Dresses,5,167.81,a07baa12-10a2-47de-920a-54c4b158907d,William Curtis,28,19.26
+2024-06-16,Cocktail Dress,Dresses,6,193.85,45f387eb-5b7d-4317-ad18-d5849a54690e,Connie Hart,25,28.13
+2024-07-28,Casual Shirt,Shirts,7,130.84,b1e96b14-aa0b-4cab-854a-990e008cef77,Scott Meadows,13,23.44
+2024-07-04,Cocktail Dress,Dresses,5,126.1,83347153-72d6-4969-9a50-950a361f971d,Dylan Beasley,9,20.02
+2025-01-14,Summer Dress,Dresses,10,81.74,ac838f67-258c-40e7-9ee5-744d119d7577,Jonathan Hall,15,21.11
+2024-08-09,Maxi Dress,Dresses,5,88.95,21a15bce-12ec-48f2-81a7-2f9950c9a748,Anita Hawkins,3,21.82
+2024-04-03,Summer Dress,Dresses,10,27.78,af82169f-4422-42fc-904c-9c1631a03ba4,Alice Miller,29,9.05
+2024-07-29,Maxi Dress,Dresses,5,43.29,2a065149-bdeb-420b-90a0-86047b5ee69b,Kenneth Mathews,22,19.94
+2024-11-17,Jeans,Pants,7,188.13,9b77207b-7837-4f9b-97d6-be2453b13595,Devin Martinez,18,7.91
+2024-02-06,Formal Trousers,Pants,6,37.27,0d35cf5f-c3da-40d7-870e-d3e1038a1aca,Frank Berger,20,11.67
+2024-06-06,Formal Trousers,Pants,4,132.04,8ee5dd24-5eda-49e6-a3ac-4c2b9d33e598,Jonathon Armstrong,17,8.65
+2024-02-17,Linen Shirt,Shirts,4,62.88,66bdd2cc-f944-4ffe-a2c0-f58baf47c397,Tammy Powell,6,11.35
+2024-02-19,Evening Gown,Dresses,5,83.85,ad82f723-f081-4ce6-bc61-25698d08ac5d,Karen Thomas,6,27.8
+2024-08-22,Denim Shirt,Shirts,4,54.38,5fa6472f-5f4a-40ca-9028-c9bd4f7d4733,Kelsey Pitts,4,17.34
+2025-01-08,Casual Shirt,Shirts,2,39.29,3a57475f-92ff-495f-a4ba-ab9a951c09aa,Susan Pierce,15,22.69
+2024-11-14,Casual Shirt,Shirts,6,30.8,7b9053cd-64e2-414b-94fc-e1d954da9fb6,Jonathan Burke,12,29.9
+2024-10-04,Cocktail Dress,Dresses,9,197.59,4f8b85ee-c208-4c68-8888-1873622e497e,Emily Klein,27,9.83
+2024-08-24,Chinos,Pants,7,172.99,b6c9fe9c-8064-4724-bc01-7f815c937f21,Wendy Gonzales,20,16.6
+2024-06-09,Summer Dress,Dresses,8,166.46,78636fad-1e46-4157-a4c7-45aa9338e13a,Courtney Fernandez,16,3.66
+2024-10-16,Chinos,Pants,1,80.67,9daf514b-8f90-4c5a-8740-2fb8388a26aa,Adam Bryant,14,11.22
+2024-04-12,Formal Trousers,Pants,9,63.24,b7d1d6c1-c02e-49ec-8ff8-36f81a918418,James Ryan,29,6.32
+2024-10-12,Summer Dress,Dresses,6,171.61,0530a3ef-ecd1-409a-965b-d83827ca584b,Danny Perez,26,0.28
+2024-10-19,Chinos,Pants,3,54.0,5c28d8d5-f05e-4992-874c-af9b18994354,Rebecca Elliott,2,22.96
+2024-07-08,Denim Shirt,Shirts,7,24.98,32ce778a-b5e6-42f3-801e-c0e2ccc2323c,David Estrada,23,29.17
+2024-04-14,Summer Dress,Dresses,7,78.21,ead0472d-39b6-40d0-8695-8fcab76d76b1,James Hernandez,14,25.14
+2024-01-31,Linen Shirt,Shirts,8,116.57,080afa08-4270-420c-a659-f528276b16ca,Stacey Robinson,15,19.94
+2025-01-05,Chinos,Pants,8,42.16,e9e61f47-47a8-4062-85c9-2f887e363a3e,Christopher Chapman,21,23.96
+2024-12-30,Joggers,Pants,5,136.97,8fa343fa-66ae-4953-a2d2-f88b93c5854f,Laura Smith,26,5.22
+2024-07-10,Summer Dress,Dresses,8,31.02,496ba2a9-110b-40bc-8cf2-27cf15ce2a1d,Mary Le,26,10.25
+2024-09-14,Cocktail Dress,Dresses,9,80.88,c06bfad7-86f7-4f51-8a31-766a0597af84,Michael Glenn,1,8.3
+2024-10-11,Linen Shirt,Shirts,8,59.42,ffcbf5f2-5e51-4f8b-aa96-953f8513be2b,Caleb Jackson,24,8.3
+2024-02-20,Jeans,Pants,10,79.74,0471df7b-38cc-4d48-8866-cbca7d0e9f4f,Nathaniel Smith,22,14.32
+2025-01-26,Evening Gown,Dresses,2,45.52,96067530-c561-44fe-bc88-621d9ccf5997,Aaron Schroeder,14,16.43
+2024-11-14,Linen Shirt,Shirts,4,130.12,6448b4f8-1b74-4607-87c2-1ec4e77b619a,Joe Green,21,8.82
+2025-01-12,Evening Gown,Dresses,5,99.13,a4559c9e-675d-4b27-802c-4c0ece2aa8b9,Tina Graham,26,3.6
+2025-01-08,Evening Gown,Dresses,8,140.47,994a6fd7-9db6-43a3-8590-ffbd3c819b29,Glenn Wilson,11,8.53
+2024-06-23,Chinos,Pants,8,107.83,fe81797d-fc7f-4eeb-97bb-f0a7bded19ab,Jennifer Meza,3,10.73
+2024-07-06,Evening Gown,Dresses,5,131.03,30ec48c2-e075-4b66-a617-003f4e550637,Ashley Murphy,8,11.59
+2024-02-18,Joggers,Pants,5,151.52,7f9760ed-5372-489c-b013-75446d686ce9,Renee Sexton,3,27.81
+2024-08-27,Linen Shirt,Shirts,7,132.76,b601f8e4-cb00-4b15-97b2-5350b4566da4,Juan Cook,6,22.45
+2024-07-26,Casual Shirt,Shirts,1,67.22,9bb37c74-903e-4d8d-a37e-8163640a57c1,David Sherman DVM,3,6.82
+2024-02-19,Evening Gown,Dresses,3,94.93,c82f8768-c423-4166-b116-b3ce7445cd03,Joshua Hale,9,22.78
+2024-11-13,Formal Shirt,Shirts,1,190.26,d84796cf-55bc-46e6-b06a-5adce834dd26,Tiffany Brown MD,22,9.8
+2024-12-20,Summer Dress,Dresses,9,170.46,402221bf-4627-4aad-8a5e-51cbbe14ed4c,Cindy Carrillo,14,13.15
+2024-02-13,Evening Gown,Dresses,8,111.92,065e8b52-1988-4ba3-aa0c-0fd63a64029e,Antonio Trevino,12,7.75
+2024-05-07,Linen Shirt,Shirts,2,126.28,cef10b88-7605-4289-a2d9-aa2a4d3d4e0e,James Mcgrath,8,2.16
+2024-10-07,Formal Shirt,Shirts,3,64.69,1341b665-ab1f-44f2-af3c-c6b12cab5638,Nicholas Miles,21,25.89
+2024-06-14,Linen Shirt,Shirts,10,47.08,aaceb3ae-b7d5-4855-ab9c-77f317f3f494,Julie Owen,0,9.34
+2024-06-22,Cocktail Dress,Dresses,8,94.84,2275d906-05b6-4187-8c50-0fe788eac00e,Jacqueline Shaw,26,9.46
+2024-06-09,Summer Dress,Dresses,8,49.74,43b36fe9-b3e5-4c8b-8e82-6bb7df124414,Rachel Beck,3,13.96
+2024-05-16,Denim Shirt,Shirts,1,156.13,f9190e85-ada3-49a6-81ab-6b47ee52dde2,James Stanton,19,24.43
+2024-04-14,Cocktail Dress,Dresses,6,109.0,053043ac-1488-4489-8030-bccd8797a688,Jay Price,15,27.72
+2024-07-27,Joggers,Pants,10,119.42,a43d2e46-08e6-4dde-b12f-e37c5e51b3ba,Mr. Victor Johnson DDS,27,27.88
+2024-04-06,Maxi Dress,Dresses,3,52.83,0564aefa-741a-46fa-aa8b-1e514027c45c,Anthony Perez,9,17.37
+2024-04-12,Cocktail Dress,Dresses,6,81.45,ba1ad24d-f296-4233-a57c-595f83b856e6,Robert Jones,18,15.28
+2025-01-02,Linen Shirt,Shirts,2,199.94,ee57f7a1-1dca-406d-96d9-5ca4438eebca,Richard Ward,3,1.14
+2024-09-05,Evening Gown,Dresses,1,181.94,e26753ab-cbb8-4690-8d43-4ec1017454e6,Samantha Peterson,22,16.88
+2024-05-04,Evening Gown,Dresses,8,159.04,b849a9df-229b-4fc0-a0e9-cafcf8d6c68c,Heather Duran,8,0.4
+2024-02-16,Summer Dress,Dresses,3,173.63,00b955d0-fe58-44a6-a4a7-132cdc48a42c,Nichole Palmer,24,8.18
+2024-09-06,Casual Shirt,Shirts,7,137.52,d48e375c-9b46-43b5-9be6-5385106085cb,Michelle Scott,3,16.22
+2024-08-27,Formal Trousers,Pants,1,80.67,2e91c25d-893e-4389-aec4-de21b811e12c,Edward Edwards,15,25.34
+2024-05-09,Cocktail Dress,Dresses,5,195.08,39a4dd0e-9f56-4218-aa02-7a78040a5436,Jake Kemp,20,4.51
+2024-05-15,Jeans,Pants,3,48.89,654720a5-07e4-4d44-af6a-6f94cb86a504,Katrina Yates,7,4.52
+2024-02-11,Casual Shirt,Shirts,4,32.91,1f06b449-8e7d-4d38-b335-52341627fc49,Peter Winters,26,12.92
+2024-07-24,Linen Shirt,Shirts,7,55.31,54368d8d-7f70-4a4f-8ba1-270bcb4c05f5,Heather Vazquez DVM,17,16.12
+2024-11-26,Formal Trousers,Pants,5,76.04,642652f9-162f-444e-9ed9-6de861a40061,Kevin Jones MD,22,28.42
+2024-12-29,Joggers,Pants,4,63.69,bcfba1a8-5098-44d3-b459-77d2f6831689,Deborah Moon,5,27.09
+2024-08-11,Casual Shirt,Shirts,2,190.93,2e647d09-9597-4713-b572-f087aa13c16e,Caleb Romero,7,25.93
+2024-08-21,Evening Gown,Dresses,10,60.44,99321966-4911-4918-8c5f-186c28eeed65,Jessica Petersen,22,22.88
+2024-02-29,Formal Shirt,Shirts,9,151.16,bee976ad-1649-4543-b116-686a1630ce6a,Nicholas Bonilla,20,21.28
+2024-02-12,Casual Shirt,Shirts,6,148.95,a433e56c-3060-4a6a-9249-95d6c5a7a224,Melissa Leblanc,7,23.91
+2024-04-13,Summer Dress,Dresses,1,25.55,a4c3af7e-16f4-421f-bb57-fc390d686eb7,Tiffany Day,29,14.72
+2024-09-21,Casual Shirt,Shirts,10,157.87,0576ad17-6137-4aac-9fd3-911d45cadb45,Marc Leblanc,14,21.63
+2024-10-17,Casual Shirt,Shirts,2,116.11,ddf40c9a-a321-4c13-97ff-61a0d44a2cb3,Elizabeth Lewis,11,20.11
+2024-10-22,Evening Gown,Dresses,10,25.1,7df5557e-f5c1-45ee-afcd-4e7800a77087,Diana Murphy,4,24.93
+2024-08-04,Formal Trousers,Pants,4,100.12,a7c24d47-0303-48ff-9737-88a95e52b2cd,Heather Wright,16,28.15
+2024-06-05,Cocktail Dress,Dresses,3,185.58,5585c925-57d3-4794-babe-1f0da03e1eb9,Michael Payne,21,6.86
+2024-03-21,Maxi Dress,Dresses,5,85.48,d6f90941-8001-48d0-869f-1a63302cf8e0,Daniel Cline,6,12.86
+2024-05-06,Cocktail Dress,Dresses,10,90.11,c9d8bcbc-f199-4ef9-8189-f3c7bc684692,Denise Brown,20,10.64
+2024-07-14,Summer Dress,Dresses,9,20.48,73a1863e-ef0a-4f1b-a59c-d9f4a2b4103f,Paul Bartlett,11,15.33
+2024-07-15,Cocktail Dress,Dresses,2,132.51,69697e35-23b1-4b9d-9cf7-d24f23bcd8a2,Marc Vasquez,15,15.52
+2024-04-10,Casual Shirt,Shirts,5,31.45,a7cbe9fc-ce4b-4a67-8f17-4531c961115b,David Reed,25,12.82
+2024-11-01,Maxi Dress,Dresses,4,177.46,5ce2015e-c3f0-4b25-8336-4fedaf2075f5,Alexander Larson,11,11.84
+2024-06-28,Summer Dress,Dresses,7,127.82,8f31f41f-884d-41e8-a3cd-c9525628b811,Jeremy Gentry,6,12.44
+2024-09-25,Linen Shirt,Shirts,6,160.86,fcddc372-b99c-489d-b585-ecdeb72a4332,Angela Becker,16,3.86
+2024-12-20,Formal Shirt,Shirts,9,25.47,ee2c61d1-7861-4d1f-a0f3-6c5039492ea1,Shannon Miller,7,22.17
+2024-04-20,Jeans,Pants,2,93.63,d16165a4-6fcc-4d52-b2e2-6839e0d25e1e,Joshua Glass,16,0.72
+2024-09-12,Linen Shirt,Shirts,8,153.29,6d5e8c45-6b6b-41e4-b7b9-dbe0da66bf5d,Tyler Lane,14,4.45
+2024-04-02,Cocktail Dress,Dresses,10,45.49,5a1ada66-14ad-4ea7-860b-5a9ac74e53a8,Steven Smith,2,10.47
+2024-06-10,Formal Shirt,Shirts,6,178.69,ddc754f3-874c-40a0-ba54-45fdb76ad030,Melissa Tucker,10,21.63
+2024-02-22,Evening Gown,Dresses,10,104.83,02ac5418-b995-49f6-bc5c-1e2e6ba04d84,Miguel Allen,11,12.2
+2024-07-21,Linen Shirt,Shirts,8,121.05,b6e11932-282c-411c-9edd-e21afa9ea5dc,Amanda Mcintyre,16,11.8
+2024-07-09,Denim Shirt,Shirts,9,57.32,9ca01d17-e9c3-4d16-831b-ebf89540a884,Jasmine Cruz,8,10.94
+2024-07-07,Linen Shirt,Shirts,5,71.64,6915464d-720b-4f6e-a535-9a887c053d3f,Tammy Sanchez,30,20.72
+2024-12-17,Denim Shirt,Shirts,5,167.52,39903660-54d8-46ed-af1d-7c737959967a,Dustin Jones,16,8.62
+2024-12-25,Joggers,Pants,3,149.57,e3a22d9a-024b-40e9-9feb-130ff4b90821,Bruce Watson,19,5.46
+2025-01-01,Chinos,Pants,4,99.99,3d99378c-87a7-418c-83c6-8d997863d49f,Jennifer Moore,18,3.7
+2024-10-18,Evening Gown,Dresses,9,23.22,1e04352d-d94c-43f1-8c33-e13ce9f25a29,Aaron Andrews,13,8.58
+2024-05-09,Chinos,Pants,7,94.7,a8a61ba5-0b7a-4c52-8f16-5eb6d7644e02,Olivia Taylor,16,26.2
+2024-09-04,Denim Shirt,Shirts,7,118.69,c264119c-9450-4314-a336-aa518fcbb11b,Marissa Harper,10,19.45
+2024-07-12,Chinos,Pants,9,197.59,a86c63a2-eba2-4ab0-808f-9aa4f7139d6e,Jessica Cummings,28,24.85
+2024-08-24,Linen Shirt,Shirts,7,135.21,4c6aeb97-2ddb-43f6-adcf-f1d1631a46b3,Andrew Jones,8,29.26
+2024-02-20,Casual Shirt,Shirts,2,162.15,cf3f8d57-e59f-47a3-a810-ed44fa939224,Ashlee Peterson,23,0.8
+2024-05-24,Summer Dress,Dresses,2,45.44,8d322fcf-7cbe-4478-8df4-6d35e384a84d,Timothy Robinson,11,13.37
+2024-02-19,Joggers,Pants,8,158.38,df587bf2-feab-4c43-9b33-eae4fcfd2e03,Christian Campbell,24,18.39
+2024-10-30,Jeans,Pants,10,89.25,3b28eb0a-4e22-4489-ad61-c4857d821f98,John Mcmahon,16,9.66
+2024-04-05,Chinos,Pants,2,177.51,1d1880fb-c6ec-467d-bd4e-baf8fca8ee98,Kimberly Ball,3,25.79
+2024-07-15,Jeans,Pants,5,125.61,1f668305-1052-4ee2-9c2e-eaa1d1f03584,Mary Anderson,9,12.42
+2024-11-23,Chinos,Pants,5,117.64,cdfdb072-9df7-45b8-afea-a7fd899fbde6,Julie Gomez,11,8.91
+2024-02-13,Linen Shirt,Shirts,8,179.02,45566be9-e117-4ebb-a401-f090a782c0aa,Nancy Humphrey,5,26.63
+2024-10-26,Linen Shirt,Shirts,1,196.06,010414ef-5ed2-419e-aa56-070f9bfb09a6,Todd Larsen,3,1.32
+2024-07-18,Casual Shirt,Shirts,2,87.24,de9b8a37-e765-4d16-a96f-626cd760705c,Kyle Santos,6,16.25
+2024-02-15,Summer Dress,Dresses,6,116.67,5763acc7-b635-4bc7-a4ab-5ae99797a8af,Kelsey Hudson,10,20.28
+2024-04-04,Evening Gown,Dresses,7,144.51,50ec3cce-ad33-4633-b661-1ace9b861107,Anna Owens,9,26.45
+2024-11-27,Casual Shirt,Shirts,2,166.89,adb85454-69af-467d-b9f1-ecac4b8f9434,Kyle Meyer,14,28.44
+2024-11-17,Summer Dress,Dresses,8,20.41,caf43952-3356-403e-9d05-538f3a7c33b2,Lynn Perry,11,16.79
+2024-09-17,Formal Shirt,Shirts,5,21.31,5edb040f-a13b-4609-922e-166bee22f84d,Joshua Lyons,19,10.28
+2024-09-06,Formal Shirt,Shirts,3,190.7,731ffa2a-b4dd-4836-8dcd-fd30b1020689,Brian Myers,17,27.35
+2024-04-05,Casual Shirt,Shirts,9,62.72,387c8bf8-08b6-4814-a63a-f5979646b275,Brittany Thomas,25,25.32
+2024-12-02,Casual Shirt,Shirts,2,112.2,ed0f6475-467e-47cc-8c1b-b3b0f6c97483,Joseph Cohen,19,12.45
+2024-07-27,Casual Shirt,Shirts,6,199.53,607da20c-375f-4a03-94a0-cbc92e636051,Joseph Moore,17,14.75
+2024-08-03,Summer Dress,Dresses,3,138.79,b616d0bb-3278-4eb5-acec-e65fbf7f8b39,Patricia Hughes,22,9.61
+2024-02-10,Evening Gown,Dresses,6,143.22,59404611-ba47-4227-9a73-9f6049976b7e,Amber Hansen,23,4.89
+2024-06-28,Summer Dress,Dresses,6,89.57,47ceee2e-92bf-440d-9b15-1c20d8b7e7e8,Wesley Miller,30,20.99
+2024-02-12,Linen Shirt,Shirts,4,100.56,21854206-da89-4a7d-85f8-48b9b20e5f63,Jorge Farrell,4,26.95
+2024-11-12,Cocktail Dress,Dresses,7,76.3,98b5516e-28c0-4346-8a64-ff0494dec6d0,Donald Bush,15,3.91
+2024-12-03,Maxi Dress,Dresses,5,30.0,ff3b5c4f-ebc2-4e04-a65f-af71f037fe54,Kyle Daniels,1,3.6
+2024-02-05,Evening Gown,Dresses,9,181.4,292863d9-7243-4d76-a901-2a2db0b31683,Michelle Gomez,17,14.48
+2024-08-26,Joggers,Pants,4,127.74,2b689ab9-8508-4b8f-81d8-fdf4869ef880,James Hampton,23,22.89
+2024-03-20,Joggers,Pants,2,101.54,4ec7e10a-2150-46b2-9699-4f183ed9de95,Michael Gibson MD,15,13.22
+2024-06-30,Evening Gown,Dresses,6,92.21,cbe34126-43c7-435b-b0f6-dacc88269acf,Andrew Taylor,6,6.15
+2024-11-03,Joggers,Pants,6,62.96,183ef254-8ce0-4bee-bfb3-6bb22ada81a9,Stephen Chase,19,23.11
+2024-04-30,Formal Trousers,Pants,3,39.35,4ba73abb-784e-419b-a421-e2012027028b,Angela Romero DDS,13,26.52
+2024-06-16,Linen Shirt,Shirts,9,168.46,46282f4a-f56f-4a65-a07a-d31af1e9f911,Jose Fuller,22,24.63
+2024-05-10,Joggers,Pants,1,29.41,e9d84a0a-f216-4edd-aec9-58302b171c07,Rachel Townsend,12,16.64
+2024-12-07,Joggers,Pants,1,90.43,b98aa247-dc55-4c14-9024-a34134d75f4e,Katrina Ellis,23,8.45
+2024-07-31,Summer Dress,Dresses,3,92.11,63d391e3-e951-4120-8651-8c73dbd04af5,Jacqueline Anderson,6,3.46
+2024-08-12,Cocktail Dress,Dresses,9,36.92,a746c35c-6198-4b15-ae94-b660dbdfc580,Gary Garcia,1,15.86
+2024-04-24,Chinos,Pants,1,52.0,aa1d3164-0980-4428-adaa-b5f053fa4852,Donald Friedman,25,28.13
+2024-03-24,Summer Dress,Dresses,2,29.43,67df0668-203c-414a-bf4c-5e7a549742fc,James Prince,27,26.69
+2024-06-14,Cocktail Dress,Dresses,10,74.06,1472e1d6-4476-4860-aa26-4430d8cec41e,Cody Hunt Jr.,26,1.18
+2024-07-23,Casual Shirt,Shirts,3,40.05,22e56887-d8f7-4ba0-ba33-0f0c331e4862,Andrea Adkins,4,10.92
+2024-04-27,Linen Shirt,Shirts,4,85.09,f23dda6e-3b71-403c-8de6-7f7b9ffef8bd,Jessica Conley,21,26.02
+2024-12-08,Summer Dress,Dresses,5,77.69,337133de-7b76-4695-a0c9-e8971dcd16a9,Mary Larson,13,5.74
+2024-10-16,Cocktail Dress,Dresses,7,182.46,94c91257-b044-469a-a577-2eea577bb2f8,Jennifer Baker,7,29.58
+2024-05-23,Denim Shirt,Shirts,1,52.76,66f1558f-b1e7-4549-9967-1a85662c9e15,Bianca Henderson,9,28.82
+2024-08-28,Summer Dress,Dresses,7,161.38,04a28ae6-1425-457e-a27d-88e053b941be,Travis Baird,28,4.3
+2024-05-24,Chinos,Pants,4,153.69,647237dd-190f-4cd4-b909-84ea06d21350,Nicole Miller,9,6.08
+2024-05-29,Formal Shirt,Shirts,2,136.71,8d77229a-010f-4a51-a75f-932fcb7b96af,Kelly Simmons,8,2.36
+2024-09-09,Summer Dress,Dresses,1,23.39,dba8fc67-385f-4bbc-a0ba-6f2fbd4a7ed3,Ashley Matthews,29,7.99
+2024-03-28,Formal Trousers,Pants,9,174.81,11d78547-482a-48fe-8bca-503bf2d31190,Joy Ellis,0,10.35
+2024-04-07,Formal Shirt,Shirts,6,40.75,87132be2-2319-44f8-8803-1352f5a14978,Terry Wright,1,24.76
+2024-07-23,Chinos,Pants,1,135.75,c4edaf08-3019-4eb2-a03f-60cd695e9b08,Sandra Davies,1,11.08
+2024-05-08,Formal Shirt,Shirts,4,43.01,fec9e4e9-9179-440a-bf16-194e5c81413c,Sarah Edwards,18,14.54
+2024-07-12,Formal Trousers,Pants,6,89.77,34ddfa39-7483-4802-a5b5-00b17ed46b6c,Katie Zimmerman,12,24.02
+2024-11-22,Evening Gown,Dresses,4,191.59,d0f35443-dd1e-4203-ad5b-137edb3e5489,Brittany Thompson,22,13.07
+2024-05-01,Chinos,Pants,4,141.46,09f828cd-1617-4de2-8ba3-8e4f02685e86,Dominic Harrington,11,17.97
+2024-03-30,Summer Dress,Dresses,9,94.03,55a082ab-5bf9-4419-a2a4-039b6903b331,Rita Golden,10,22.07
+2024-05-01,Cocktail Dress,Dresses,4,97.57,05c7511c-e1d5-42aa-a10e-e13e9e7320c6,Tammy Shaw,19,25.52
+2025-01-18,Joggers,Pants,5,44.48,0582b7b1-5d6e-4c17-9b34-93ed84e1139f,Steven Morales,8,1.86
+2024-11-21,Summer Dress,Dresses,9,165.12,c2cd665e-4b1b-4a40-a0fb-feab23c25112,Lisa Anderson,27,10.19
+2024-05-23,Joggers,Pants,5,140.07,c86d9fd2-47f5-403b-8d7f-0dfd6df1b4b1,Andrea Ford,29,16.38
+2024-11-18,Formal Trousers,Pants,8,50.5,21f39552-6854-4a21-acbd-46064ae0af4f,Destiny Smith,17,22.27
+2024-10-28,Maxi Dress,Dresses,2,109.52,d9cbc452-345d-41f3-b972-f73debf2692f,Erik Ross,0,7.63
+2024-11-11,Casual Shirt,Shirts,1,134.87,405dfa3a-798a-40ef-a59b-29333e3d88c9,Taylor Hernandez,17,11.56
+2024-05-25,Linen Shirt,Shirts,8,146.9,7e0eff76-a477-4439-b94b-e856ecaca0f6,Dwayne Spencer,8,27.43
+2024-12-27,Linen Shirt,Shirts,9,179.09,c0e12258-cb12-4bb1-a7dc-07979a699be5,Dr. Bethany Wiggins,12,20.52
+2024-06-25,Chinos,Pants,7,151.18,245f0322-55e9-436a-b055-5683dc3dbbe3,Rebecca Young,30,6.44
+2025-01-23,Maxi Dress,Dresses,5,104.35,140ed3e9-b983-45e4-b272-9b5da84a5fed,James Williams,14,0.1
+2024-04-15,Joggers,Pants,3,30.35,0661b214-57d5-4943-939b-b47368240561,Brittany Hicks,23,18.73
+2024-10-25,Jeans,Pants,6,186.25,2bab1455-8801-4163-a082-a91809c53d5a,Daniel Martin,6,19.47
+2024-02-28,Formal Trousers,Pants,1,130.79,7d6f93ab-25d0-4391-af3c-ef86e0fdb45c,Stacie Berry,5,18.43
+2025-01-12,Joggers,Pants,7,176.26,e22f71a9-9138-4da9-ad3b-52112b35c94a,Charles Ali,21,14.44
+2024-08-10,Chinos,Pants,4,31.34,97185505-c343-41c6-a687-600635b90ec2,Cynthia Charles,21,20.34
+2024-10-27,Formal Shirt,Shirts,7,81.27,7d1e9dee-3f34-4a43-b8ce-6f94445f3a1c,Vanessa Gomez,24,10.78
+2024-08-06,Joggers,Pants,7,177.51,a57ab21e-287f-4201-a650-e9837f29b7c1,Bonnie Nichols,19,2.49
+2024-12-31,Formal Shirt,Shirts,2,126.19,e524394b-9d5d-4ae6-8994-6a0d592b14a2,Michael Dalton,30,17.22
+2024-03-17,Denim Shirt,Shirts,6,188.26,0c15ec50-5e4a-4ad4-b509-6fa191cee13b,Jason Beard,1,21.56
+2024-04-09,Casual Shirt,Shirts,8,158.66,c668620a-7111-4cb3-a0b7-9c0322b9a0ee,Marc Santos,22,29.3
+2024-05-30,Formal Shirt,Shirts,10,108.0,591657ea-0b50-4983-90dc-7167867b2e23,Michael Larsen,25,17.61
+2024-10-17,Jeans,Pants,7,192.9,99f82647-49e6-4b78-b1a4-b3c56c0abbe0,April King,19,0.71
+2024-04-20,Formal Shirt,Shirts,4,104.16,64ae3c55-efd8-4cd1-8112-b33e3822eab0,Kimberly Shaw,14,7.71
+2024-07-03,Chinos,Pants,9,101.4,9610a0c2-81ce-475b-be36-d11af5b61c3b,Jonathan Henderson,6,27.13
+2024-12-14,Joggers,Pants,1,31.38,0f277d89-6d84-4973-9a4a-b0cb5c67315d,Erica Garrett,15,20.28
+2024-03-26,Formal Trousers,Pants,3,20.41,cbd57826-d509-423d-9d51-4db8817c66cd,Amanda Johnson,20,9.71
+2024-05-23,Evening Gown,Dresses,7,84.81,eb259af3-c089-49d7-be83-5b167d19bc45,Johnny Martinez,6,3.4
+2024-08-14,Maxi Dress,Dresses,5,28.51,0f9e4017-55ff-4fa0-9e83-59faf8ae6707,Dawn Moreno,21,9.07
+2024-07-02,Formal Shirt,Shirts,3,20.02,3b5f5d7f-e20a-4548-a499-d6664b9a4c8b,Brooke Hall,26,21.61
+2024-05-25,Linen Shirt,Shirts,1,183.97,a146101c-dff1-4822-80d7-f6e5f977729c,Jessica Russell,14,15.98
+2024-09-08,Chinos,Pants,7,116.22,5854846a-4f06-4080-b48f-066fbc363323,Lauren Stuart,15,21.95
+2025-01-08,Chinos,Pants,7,188.88,47962fa1-261e-4daa-9b26-1cbc09c63478,Christina Rivera,1,1.61
+2024-12-26,Summer Dress,Dresses,3,139.52,cd375132-c50d-42da-9b18-713a42641b26,John Lucas,12,8.92
+2024-03-27,Formal Shirt,Shirts,2,105.32,7e83783e-5645-4331-a304-ff1b0cd5b762,Steven Bush,22,28.04
+2024-07-12,Maxi Dress,Dresses,2,31.76,a9fb7514-1e41-4dc4-987e-2cba4d440a55,Jacob Stewart,23,24.76
+2024-04-11,Linen Shirt,Shirts,1,182.57,b71362fa-9f7f-4324-8a23-0041f90c1dcb,Edward Coleman,10,24.47
+2024-12-13,Maxi Dress,Dresses,7,77.23,6346dc3a-d3cb-463b-8c37-68debe2ceed6,Michael Nelson,19,23.9
+2024-05-01,Maxi Dress,Dresses,4,129.53,ead238cd-4393-4857-878d-80873ed1d43f,Daryl Clark,14,17.3
+2024-04-11,Denim Shirt,Shirts,2,86.3,0a8aaeee-2205-4557-9676-be9bbd7e5596,Edward Lam,4,13.98
+2024-05-12,Joggers,Pants,7,187.23,aca7b70e-b8e1-4eb1-b0f5-06c1745f972f,Nicole Mitchell,5,15.67
+2024-02-20,Joggers,Pants,9,146.72,c2cb0bac-9ec4-475f-b296-3eef6914b3fc,Sherri Mitchell,4,29.08
+2024-08-12,Linen Shirt,Shirts,4,53.51,f260f332-33b6-4e55-bec8-b3880025b5fa,William Sellers,28,19.26
+2024-12-23,Summer Dress,Dresses,5,99.1,da72ca68-1d63-411a-b93f-860212f6018a,Marie Conley,3,28.27
+2024-11-12,Maxi Dress,Dresses,2,78.26,10f9bbf7-ffd1-43e6-9359-96e968dbbc91,Grace Mcclain,4,19.85
+2024-08-03,Jeans,Pants,3,105.11,3bcf8284-bbac-4201-a7f7-a06e1170bbdd,Michael Morris,17,7.47
+2024-06-01,Evening Gown,Dresses,10,86.46,46c9e4db-7959-4faa-9721-da56fc0fb6b2,Keith Wilson,26,16.34
+2024-04-12,Joggers,Pants,6,105.09,d2088d10-90a9-4ed9-9cab-01f41abd270d,Sarah Vega,2,12.3
+2024-03-01,Cocktail Dress,Dresses,3,43.84,ea920082-ed54-423c-a692-b53520219ebf,Katherine Patrick,29,17.99
+2024-08-16,Cocktail Dress,Dresses,5,122.9,354f0ae4-4164-467f-ae3a-5c75257dbda9,Heather Herrera,20,29.39
+2024-08-11,Formal Trousers,Pants,4,165.2,b1e05629-27cb-44c7-9075-a8f5776904d9,Angela Marshall,23,14.34
+2024-11-29,Denim Shirt,Shirts,4,106.82,93ab74e0-a576-4621-9cf8-25f5137c509e,Michael Hernandez,18,24.85
+2024-02-18,Chinos,Pants,4,153.93,814e7914-e10a-4c96-97ce-1a3827731016,Peter Parker,11,8.83
+2024-08-13,Maxi Dress,Dresses,8,94.26,2fd08db4-01e6-4620-afc3-0b62aab68c8d,Joseph Hays,12,29.97
+2024-12-20,Joggers,Pants,10,35.15,434fbd1d-e709-4f1b-b8df-fc9862be6766,Charles Sawyer PhD,28,7.76
+2024-07-23,Evening Gown,Dresses,2,35.17,fa11019b-600d-4ed8-9dd4-3550a457bddf,Emily Coleman,19,2.29
+2024-12-07,Chinos,Pants,2,158.63,f4a78634-81cb-4cda-b366-8e27d51bb094,Kathleen Nichols,3,5.46
+2024-02-15,Summer Dress,Dresses,2,165.47,ae9cc603-601e-4478-a869-a46fddac97a4,Jacob Alvarado,12,0.82
+2024-06-11,Joggers,Pants,4,37.72,38bbfba8-31dc-4a4b-bf11-b33087307cad,Jordan Miller,14,27.08
+2024-07-02,Maxi Dress,Dresses,1,138.0,989c7a2b-247c-44c6-9d4c-0e8c3e4af3ff,Heather Taylor,26,7.2
+2024-02-05,Joggers,Pants,2,101.55,ddaea2af-65cb-437b-a313-7be7d44d383c,Jonathan Osborn,20,0.12
+2024-02-28,Denim Shirt,Shirts,2,29.66,b6380083-4b47-4fbb-b8f7-b09e1669915e,Joel Smith MD,6,27.5
+2024-09-14,Linen Shirt,Shirts,9,158.52,7df5bd46-1d9d-4f76-84b2-f3654daf048b,Brian Gibson,19,27.04
+2024-04-29,Formal Shirt,Shirts,2,71.58,107a3889-f276-4a3e-a4d7-440ea0be2193,Timothy Medina,13,1.49
+2024-10-07,Jeans,Pants,1,104.43,927f4073-18e0-4972-93a3-24964851b82b,Anthony Hooper,25,28.04
+2024-12-26,Summer Dress,Dresses,8,190.53,7dc93b12-9d11-4f1e-95be-e76085a19cf8,Jeremy Ford,18,17.52
+2024-03-06,Denim Shirt,Shirts,7,176.23,a3f6e566-23c3-48d9-a840-a99ca8771bc6,Douglas Williams,2,16.47
+2024-11-15,Evening Gown,Dresses,4,190.65,93ea9b11-5d50-471b-9f64-a312192fe112,Randy Leon,19,11.84
+2024-05-11,Summer Dress,Dresses,7,108.72,42a6666c-086e-410a-b9c5-a93eea3587e5,Jason Hooper,28,19.01
+2024-03-29,Linen Shirt,Shirts,6,125.23,9eba873f-bef3-4d15-8fd2-ac513df69c11,Jennifer Lopez PhD,10,18.45
+2024-11-12,Evening Gown,Dresses,4,171.13,bffad72f-9a9a-480d-abd9-2c7b66dd5bb2,Donald Rivera,4,10.2
+2024-09-29,Denim Shirt,Shirts,10,187.51,90d6a3cf-670f-4984-8695-f9c1939decaf,Ryan Henderson,14,6.66
+2024-04-19,Summer Dress,Dresses,2,189.58,00b2a070-9fbf-4cc9-804a-2e0b2135afb7,Daniel Smith,18,24.06
+2024-04-13,Summer Dress,Dresses,8,37.14,6193e132-d16f-4f30-9789-7003593fb8c3,Robert Garcia,20,8.71
+2024-12-24,Denim Shirt,Shirts,5,144.74,c9ab1402-0123-4ad6-ac73-607a3c37f0ca,Victoria Pierce,26,10.86
+2024-12-27,Summer Dress,Dresses,7,91.05,5077a627-f65e-4942-aac9-65683b49137c,Laura Patton,21,6.34
+2024-11-05,Summer Dress,Dresses,7,184.5,32a2fe0d-af18-4f59-b8ce-94f48e9707d3,Michelle Reynolds,23,21.79
+2024-11-20,Jeans,Pants,7,154.15,625a7293-170b-4ec0-ad98-314cc0a98901,Eric Hall,7,29.61
+2024-10-25,Maxi Dress,Dresses,7,148.77,a5f8909d-5281-4954-9a3d-fb378172a009,Andrew Carter,4,6.91
+2024-08-11,Cocktail Dress,Dresses,9,192.48,0b3c41b4-9b60-4394-a809-6ea66eefad48,Lauren Mejia,7,10.22
+2024-06-06,Casual Shirt,Shirts,5,109.54,96943210-25af-4a8a-a34a-4f0f971af245,Ronald Nelson,24,14.29
+2024-08-16,Cocktail Dress,Dresses,2,167.55,29a27863-67a6-4a40-bbd7-689cb518eb17,David Thompson,21,2.88
+2024-03-23,Linen Shirt,Shirts,4,121.47,cff20cfb-49ad-44eb-bfba-588183e28ce6,Michael Mccarthy,19,21.26
+2024-02-17,Jeans,Pants,2,71.57,0b58ef0a-3fa6-41a3-bdaf-9936270bb241,Bruce Wells,21,11.29
+2024-08-16,Cocktail Dress,Dresses,8,187.56,3b9eea0a-1b95-4e27-a7a7-93d20ed7b93f,Heather Moreno DVM,1,5.73
+2024-03-05,Formal Shirt,Shirts,1,51.49,22f79169-3b6e-45c6-8a21-9e703db9bdc0,Allison Espinoza,10,15.34
+2024-08-21,Formal Trousers,Pants,2,137.78,78e23f8d-fa0b-436c-a4b8-bf08fb336044,Jennifer Cooper,25,10.62
+2024-09-13,Maxi Dress,Dresses,9,178.34,5f9926ed-74b2-4b43-87e8-1eaa54a29d35,John Williams,15,17.31
+2024-06-20,Linen Shirt,Shirts,1,96.98,7e070863-5092-493d-9d2d-2bde4a543265,Ashley King MD,0,13.8
+2024-04-05,Jeans,Pants,10,98.45,e9e4673b-f6cc-4703-8aeb-3de55e014585,Robert Washington,20,28.06
+2024-07-28,Formal Shirt,Shirts,3,99.31,f27c3318-4eeb-453c-a48c-68c425dea50d,Joseph Baxter,11,5.82
+2025-01-22,Linen Shirt,Shirts,10,156.28,6fbc772a-4931-4251-802c-0b21c600929c,Aaron Wang,12,25.14
+2024-04-02,Linen Shirt,Shirts,5,122.45,bc99487b-16cb-42d0-b7ff-4bbb344466c9,Angela Villanueva,18,1.59
+2024-07-16,Cocktail Dress,Dresses,2,117.19,b4052e88-5d0f-454d-be1c-0bdbb48dcced,Amanda Gross,14,3.64
+2024-10-03,Maxi Dress,Dresses,9,77.56,b332fe2f-ad43-4525-b8ad-6c8c9616727c,Cheryl Smith,17,17.95
+2024-10-23,Formal Shirt,Shirts,1,40.84,96c0f102-2b49-4737-965d-4b8b2ed9bb42,Jorge Holt,0,13.58
+2024-02-14,Maxi Dress,Dresses,3,120.17,124ffdeb-593f-4dce-94b9-5ef5b1a48bc4,Jonathan Palmer,20,1.24
+2024-02-28,Joggers,Pants,8,119.82,98c37c26-8a01-4cbe-82bd-108ab828d2a5,Lacey Hodge,2,28.63
+2025-01-13,Joggers,Pants,6,135.23,6bce8a27-9cc3-450d-9181-834c3ee82810,Sharon Murphy,28,22.64
+2024-03-01,Joggers,Pants,5,186.24,7008a027-0af8-409f-a051-121c6940b8ae,Dustin Cole,20,19.83
+2024-06-06,Linen Shirt,Shirts,8,29.46,9f15e6d0-a2a1-4728-9720-cfef4ec3228d,Christine White,11,16.16
+2024-10-01,Formal Trousers,Pants,8,157.23,3c1f02e8-af27-4f4d-93b6-9a7c9e3a69ae,Brian Adams,17,27.3
+2024-03-01,Joggers,Pants,8,192.61,743eaa2c-8a63-4838-89ab-2eaf2d29624f,Randy Willis,22,3.88
+2024-11-24,Formal Trousers,Pants,8,25.43,df1bb0d5-1e5c-44d0-b2b9-b56c376594cc,Anthony Jordan,5,1.04
+2024-09-06,Formal Trousers,Pants,3,36.91,9f4f5499-3df9-42ec-97eb-e43ff8b40552,Robert Sanders,20,6.49
+2024-06-23,Formal Shirt,Shirts,10,47.22,401a6c97-17ef-4e71-8163-75e70583f183,Taylor Walker,30,12.45
+2024-06-20,Joggers,Pants,10,38.53,3d53f650-7c63-431c-97e2-5e4e64dbd8a3,Mary Buck,23,19.26
+2024-06-20,Maxi Dress,Dresses,10,197.07,38fc83d1-0ea1-4a92-9d79-bd90a9d72e8c,Arthur Hanson,14,3.8
+2024-09-06,Joggers,Pants,3,29.85,701afc30-8743-4042-90be-3a18d636cfdc,Rhonda Nelson,17,6.01
+2024-04-30,Evening Gown,Dresses,9,90.71,a0334b3c-08b1-4c8c-a721-1e6e8cb36334,Julie Cook,13,17.78
+2024-04-10,Linen Shirt,Shirts,4,176.89,a0661db8-b5e3-4c09-9806-147963a651e2,Dennis Brown,5,14.25
+2024-05-08,Summer Dress,Dresses,9,34.11,f7eda88f-eb8a-49fb-a917-24a25000c6fa,Ann Decker,19,22.47
+2024-05-31,Joggers,Pants,5,66.92,f55ebcdf-7eb2-4d1e-b505-6274e44bbfbe,Anthony Turner,27,20.25
+2024-11-12,Chinos,Pants,5,122.66,bb1f3ce2-9485-4894-86bb-0c7796ea3d10,Kimberly Ruiz,13,20.79
+2024-05-22,Evening Gown,Dresses,7,114.32,6bc2b6c3-a965-470d-a9db-bfb5b2361cae,Kathleen Murphy,9,9.54
+2024-05-07,Cocktail Dress,Dresses,6,187.46,816af631-e6a7-4ea1-bd10-7d76d3187a8e,Erica Gonzalez,8,13.59
+2024-06-03,Formal Trousers,Pants,1,142.31,6b66454c-d1ba-4cea-a6aa-0be1eb068183,Crystal Meyers,3,15.3
+2024-05-24,Maxi Dress,Dresses,4,38.04,6a41e10a-ee45-4478-9253-f5508a9ece33,Katherine Jackson,1,20.51
+2024-08-05,Chinos,Pants,10,88.77,19c3f993-b9d8-458a-b8bb-453bbd213f51,Holly Herrera,19,6.07
+2024-04-02,Summer Dress,Dresses,8,170.6,5b01578b-7391-4d36-8574-cb3693f6856a,Marissa Leblanc,11,3.86
+2024-03-23,Formal Trousers,Pants,5,32.21,ddc2a3e2-f596-4afa-bd90-10e26a987736,Joshua Walters,2,21.71
+2024-10-13,Formal Shirt,Shirts,1,133.62,b0f82eb7-e91b-442e-8cc8-ad517ddb4ce5,Aaron Hodge,29,14.74
+2024-09-24,Casual Shirt,Shirts,8,108.95,e9b719c6-4a04-4c95-a94a-bc2ba6aa1597,Joseph Glover,2,20.24
+2024-09-12,Cocktail Dress,Dresses,4,78.76,221efac3-fbe6-4848-a7f7-769b3937599c,Stephanie Peterson,5,22.01
+2025-01-15,Cocktail Dress,Dresses,3,151.31,ec05451d-ca6c-4ef8-8320-48444b0dab62,Alexander Riley,28,16.27
+2024-02-01,Joggers,Pants,4,184.19,e1e4e1f6-d95f-4529-8f48-977a7253f1be,James Gonzales,22,21.12
+2024-05-04,Denim Shirt,Shirts,7,152.87,c5b5484f-1212-4ef7-989e-a7f45d12eae2,Dr. Angela Franco,11,12.24
+2024-02-23,Maxi Dress,Dresses,8,190.91,4cbe7210-18d8-4926-8702-b5c77e3e9a80,Amber Rhodes,21,12.34
+2024-06-27,Formal Trousers,Pants,3,63.99,588d7fad-e588-4b8a-b30f-7ee592248286,Kimberly Allen,6,4.4
+2024-08-27,Chinos,Pants,3,130.26,7e57b12c-5fc0-4c80-b771-3b8106cd80b6,Bobby Murray,17,6.86
+2024-11-18,Evening Gown,Dresses,3,152.74,2ff185a4-780b-4838-9053-3ccb7452b94c,Katelyn Snyder,6,8.93
+2024-11-15,Jeans,Pants,7,57.8,1701afab-97f7-4a14-a5bd-a23547cf36f2,Lynn Stevens,13,28.38
+2024-04-03,Evening Gown,Dresses,5,189.4,46d020cc-6d2e-4a58-a625-967c0112786c,Daniel Dunn,10,16.56
+2024-06-29,Linen Shirt,Shirts,5,131.55,71a7edcf-43a9-42db-9b29-5d220d3c8a2a,Christopher Serrano,15,20.43
+2024-11-11,Summer Dress,Dresses,10,143.93,a046f020-0ebd-4d2d-8471-ec594d2cf789,Mary Davis,8,5.94
+2024-07-30,Evening Gown,Dresses,3,97.19,f60b6c32-3fc9-4b5c-8f19-4b42556eddb3,Sophia Howell,22,10.37
+2024-11-07,Chinos,Pants,3,74.46,3963a9fc-612d-4058-8739-9ed68b4d8ae5,Stephen Morgan,4,27.13
+2024-03-30,Maxi Dress,Dresses,3,62.03,df2dc137-71b2-4304-a0df-dcf1e0e4f6af,Ashley Dalton,10,3.29
+2024-07-03,Linen Shirt,Shirts,7,149.82,96c56d3e-afe8-4db2-a471-e96f8906512f,Dylan Floyd,10,29.61
+2024-02-03,Evening Gown,Dresses,7,25.31,0720114a-c4e4-4164-aea9-5589524aed34,Stephanie House DVM,5,29.06
+2024-05-08,Formal Shirt,Shirts,8,155.6,29c041a2-2ec8-4382-ba76-d2e4370d7418,Ryan Wilson,0,25.22
+2024-02-13,Cocktail Dress,Dresses,6,185.85,00786a09-9600-4443-928f-5ed6a1015d4b,Sandra Hall,0,0.78
+2024-06-23,Cocktail Dress,Dresses,5,21.48,365c17d9-a3bc-44d6-a767-000035d86852,Anna Chan,26,7.8
+2024-03-14,Maxi Dress,Dresses,1,142.48,5f5792c5-897b-4a91-a90e-9c84b4e11b57,Kevin Hernandez,24,8.49
+2024-09-09,Chinos,Pants,6,34.28,f13da3d7-0c28-49ff-8c0b-381b2be299a8,Lisa Clayton,21,23.1
+2025-01-05,Casual Shirt,Shirts,1,87.36,05155475-9cc6-4ce0-8644-3ea8776d19e7,Brandi Lopez,13,24.65
+2024-09-16,Denim Shirt,Shirts,4,183.05,47d774dc-a025-4c5d-bc15-c47ae1a9a35b,Mindy Lyons,28,11.17
+2024-12-21,Denim Shirt,Shirts,4,30.43,47106d0f-d9a4-42e1-9957-5912a12cea8f,Emily Smith,26,17.08
+2025-01-16,Chinos,Pants,9,139.63,87ee470e-d22b-4c94-b8e9-a8ea0432a8e3,Frank Rivera,8,1.38
+2024-07-17,Summer Dress,Dresses,2,95.89,88437baf-ea24-44b2-9747-d41aaa899d11,Lauren King,18,28.69
+2024-10-14,Cocktail Dress,Dresses,7,128.58,5dae2b82-07e3-48f1-a365-faea9a7ba84e,Misty Martinez,9,13.81
+2024-10-25,Casual Shirt,Shirts,8,152.48,47ef8737-c954-417e-a348-49d79e9db1e3,Raymond Johnston,3,17.3
+2024-05-03,Formal Shirt,Shirts,10,114.99,ab9b0849-9c3a-4453-99e6-598144871953,Matthew Soto,2,29.12
+2024-10-19,Maxi Dress,Dresses,2,84.46,cd1eefbe-2943-47c9-85cf-db5623133d67,Amanda Wolfe,27,17.45
+2024-01-30,Formal Trousers,Pants,1,164.78,d3b32bcb-4f5a-4d3a-ade0-6e2ae39871d5,Eugene Barnes,25,11.77
+2024-08-11,Maxi Dress,Dresses,1,99.22,991a49f3-d08b-437f-af2d-0deade6a25ae,Monica Burns,10,18.69
+2024-10-26,Cocktail Dress,Dresses,1,24.43,9352985e-690b-47ad-9939-a3857f582b7c,Meagan Campbell,5,20.02
+2025-01-19,Evening Gown,Dresses,4,107.27,e23ee049-46cf-4409-8bd2-e86daa6fac18,Teresa Murphy,27,13.26
+2024-08-05,Cocktail Dress,Dresses,8,92.64,24684821-91d4-4812-b731-d4b713e58804,Amy Forbes,26,2.82
+2025-01-24,Summer Dress,Dresses,8,50.11,710d4745-b94f-4cc1-bcf5-fa960a354aff,Mary Allen,25,12.05
+2024-10-06,Maxi Dress,Dresses,10,78.76,b5d1e81e-3f4b-47d6-b8cf-4b989f310bf8,Gina Yang,20,21.08
+2024-05-21,Denim Shirt,Shirts,7,128.75,5f876069-3c15-4398-8803-fa10fb84eeee,Yvonne Bennett,22,24.85
+2024-12-07,Maxi Dress,Dresses,5,148.6,46f150e5-a3db-431f-a53f-ebac40a1df6c,Ashley Espinoza,6,26.62
+2024-10-23,Linen Shirt,Shirts,4,116.29,8b0b1fb1-ab03-40fc-97c6-d9dcc999b79e,Brittany Lambert,9,4.22
+2024-12-09,Formal Trousers,Pants,3,175.42,79a3f4a6-eeba-4bbc-b0b6-0f4c439f85e4,Summer Barrett,22,9.43
+2024-05-25,Cocktail Dress,Dresses,10,34.62,3f7adc1c-4829-4c39-a005-41ed0c665845,Diana Stanley,1,8.95
+2024-09-09,Casual Shirt,Shirts,2,192.47,e419b4e3-f33b-4814-bf76-d83fa37e2eed,Daniel Reed,1,2.71
+2024-06-12,Cocktail Dress,Dresses,4,64.46,4357c101-8b52-40c8-b20b-7dfbc4344ba0,Mark Hudson,2,22.17
+2024-12-13,Chinos,Pants,3,115.21,7e4092b2-9d03-4615-ba6a-da745d009b3d,Jessica Johnson DDS,30,1.0
+2024-11-21,Linen Shirt,Shirts,3,59.76,9f0ed39a-97f2-4c4c-bafa-3a3290f7c321,Autumn Rogers,9,17.62
+2024-11-13,Evening Gown,Dresses,10,101.44,588e478b-3511-40b8-93d6-eea433dbfa89,Henry Wright,21,0.17
+2024-03-27,Summer Dress,Dresses,7,139.97,b33a9430-443f-4c0e-88ef-956d6971ce5a,Walter Pennington,6,4.83
+2025-01-25,Evening Gown,Dresses,1,151.49,4f6e0161-9982-4a5a-a60e-f91f9a19aa33,Peter Thomas,1,19.08
+2024-10-15,Summer Dress,Dresses,8,23.45,c3b18db3-ee8c-4a2e-9276-1e94e811f471,Paul Richards,21,16.11
+2024-10-18,Maxi Dress,Dresses,8,105.55,e5922f25-da4b-432b-a4e8-7c7d26f939d0,Rodney Harris,25,21.79
+2024-05-19,Summer Dress,Dresses,7,194.88,9c325bf7-8959-43dd-9e40-23141b8e8cec,Keith Watts PhD,0,0.08
+2024-10-08,Casual Shirt,Shirts,2,112.35,252402e3-d442-4027-b16a-601036be945d,Kenneth Harper,10,13.46
+2024-08-15,Jeans,Pants,10,153.65,68991ae0-2e93-4b98-a7eb-72a9713eadbb,Sean Mckay,17,20.16
+2024-06-04,Joggers,Pants,9,128.24,71a4e972-468f-4359-a231-46d7e072312d,Marcus Anderson,12,20.17
+2024-10-22,Jeans,Pants,1,186.45,004b9732-fef5-47a5-b612-b22d697462f1,Teresa Patton,28,17.14
+2024-09-28,Chinos,Pants,1,27.18,e7f8777b-746f-4f6e-9c2c-54fb6d08a014,John Wise,16,26.97
+2024-03-10,Summer Dress,Dresses,3,120.49,8228638f-084a-45a1-9030-c3aa6c789d7a,Anthony Young,18,1.4
+2024-04-26,Jeans,Pants,1,36.59,79bb23de-32de-4cd3-a275-e8891c003c8c,Allison Bridges,18,29.89
+2024-02-22,Cocktail Dress,Dresses,7,135.58,70802747-6b94-470b-9b9b-41b96f63f469,Nicole Browning,20,13.75
+2024-09-09,Cocktail Dress,Dresses,8,108.81,cb50a2f4-c0ba-406a-8aa1-de66aebc4744,James Campbell,20,20.78
+2024-12-21,Joggers,Pants,2,113.48,18dc31e3-facb-4ef2-93b3-bdd17a671d9c,Jill Compton,24,26.46
+2024-08-01,Formal Trousers,Pants,5,96.51,de834bbb-9e60-429c-982e-a3c5b69c470f,James Phillips,10,8.68
+2024-05-26,Formal Trousers,Pants,4,73.0,aaff4d1d-d475-4994-a118-778fd18ba336,Justin Davenport,0,13.07
+2024-02-09,Maxi Dress,Dresses,5,161.64,38756967-b865-45e3-af0f-58f3a460ef07,Lisa Smith,4,10.61
+2024-09-11,Linen Shirt,Shirts,2,132.98,c06a5353-5a33-4f9c-bb20-8d69e11cccee,Thomas Mitchell,26,7.88
+2025-01-17,Chinos,Pants,9,120.96,df055190-afb9-4f77-be53-41c4c912456b,Julie Raymond,0,8.7
+2024-03-04,Chinos,Pants,9,156.08,f754219b-18c4-41f9-9ef5-1bdae0950bbe,Julie Cook,28,22.13
+2024-06-23,Joggers,Pants,5,153.54,87b7c230-7d13-4be5-9b5d-649194156bc3,Michael Foley,12,21.89
+2024-05-17,Summer Dress,Dresses,7,167.65,c1794396-8770-40b4-b1e7-684ce56e3007,Robert Schroeder,21,16.67
+2024-10-06,Cocktail Dress,Dresses,1,135.39,2512879d-1520-4202-8fba-b5136c849994,Pamela Williams,0,2.04
+2024-09-25,Jeans,Pants,1,171.89,5a987696-1270-4f7d-9fd2-997d9ead29e7,Jasmine Rodriguez,8,7.1
+2024-07-07,Chinos,Pants,10,136.95,bdfe887c-3267-4165-8968-dd5dfa2b7648,Jean Bowers,15,6.46
+2024-02-17,Evening Gown,Dresses,6,136.7,6d409385-aae9-419e-93d5-f977021f46c5,Anita Williams,30,15.21
+2024-09-16,Chinos,Pants,4,133.56,677be5f9-f647-4b51-a410-3eb48c1280dd,Kristen Brown,8,18.22
+2024-05-27,Casual Shirt,Shirts,1,120.66,bcd8a464-43ed-4ee1-b194-c4821ee38c83,Timothy Hughes,4,8.44
+2024-04-01,Summer Dress,Dresses,4,116.93,b9f20476-03d7-46f5-9e7e-6a2b726fe002,Michael Henderson,30,13.56
+2024-04-03,Evening Gown,Dresses,9,180.12,7e44c38c-74fc-4d31-a81e-b572d72ce72e,Bryan Miller,9,2.66
+2024-06-04,Summer Dress,Dresses,9,163.49,611de2bc-b186-41d9-a42d-b0f3c93f1332,Justin Cook,25,15.36
+2024-03-02,Linen Shirt,Shirts,8,183.41,4dfa749c-93ec-4e59-8c9e-b91277286187,April Potts MD,21,25.99
+2025-01-14,Chinos,Pants,1,149.87,84b1f5bf-3df9-41cc-83e7-3da343da896f,Kathleen Williams,13,16.5
+2024-04-09,Summer Dress,Dresses,6,65.77,277763cb-39db-4d2a-8d8e-340b17a7eef1,Amber Williams,27,17.4
+2024-03-28,Cocktail Dress,Dresses,9,98.73,526fcc4d-5679-4609-95f4-8d3b06cb7118,Tammy Macdonald,14,12.14
+2024-05-28,Chinos,Pants,10,146.79,ec7bfe0d-50af-4c9d-8f57-dadcf81ffaef,Cynthia Harvey,24,17.46
+2024-06-14,Formal Shirt,Shirts,6,87.61,f9c22e4e-7f6f-4e89-b69e-aacb5bf1ce62,Juan Ford,19,28.18
+2024-06-24,Maxi Dress,Dresses,8,77.12,a6ad916a-5353-4bf0-8bc3-8e358b43d927,Robert White,8,11.64
+2024-12-26,Linen Shirt,Shirts,5,165.28,c122a7c5-dbf6-4299-ad5a-708a8f74df40,Ruth Williams,23,12.59
+2024-04-07,Maxi Dress,Dresses,8,93.46,39b3d034-4e95-46b0-a19f-f39fec0870b6,Brandon Evans,8,0.87
+2024-05-18,Jeans,Pants,10,172.07,23b62991-f81e-40cb-a081-82172cd7536c,Melinda Mckay,18,1.58
+2024-02-01,Formal Shirt,Shirts,5,152.8,9a1b924f-63bb-4c4e-8dc6-01f266de78a5,Jessica Brown,9,19.16
+2024-07-05,Jeans,Pants,6,50.81,f251dbd8-8454-4fd5-8fc9-ae0bb74e2620,Andrea Peterson,0,17.19
+2024-02-10,Casual Shirt,Shirts,7,148.26,7093c46b-1663-481c-9254-19bf7f121bcb,Mary Herrera DVM,19,18.32
+2024-06-16,Jeans,Pants,4,36.12,16d7f49c-195b-4589-a76e-190146296af4,Brian Walton,16,15.93
+2024-06-08,Cocktail Dress,Dresses,3,134.76,a4908331-b46f-416d-8288-722fb56adeea,Erin Gonzalez,10,24.25
+2024-11-07,Formal Trousers,Pants,2,123.28,cd3d5592-02d3-4d05-981b-8369c8ceb667,Steve Griffith,16,29.07
+2024-04-27,Evening Gown,Dresses,9,105.17,792fa6aa-ff74-4477-aeeb-a77b201d8bee,Derek Riley,17,23.03
+2024-07-28,Linen Shirt,Shirts,3,193.64,59961676-306a-4f65-935f-43c652ab901e,Eileen Miller DDS,18,28.0
+2025-01-26,Linen Shirt,Shirts,8,112.29,ebfe9242-c138-4003-906a-f7b1a018e7bc,Lindsey Bowman,3,12.66
+2024-05-04,Maxi Dress,Dresses,8,147.13,8819ecca-e8e0-4a18-99e3-137f04464a62,Donald Floyd,28,13.54
+2024-04-04,Chinos,Pants,10,123.63,e74232f5-28a6-48da-966f-6711970892c5,Kristin Garza,18,4.66
+2024-03-14,Jeans,Pants,2,127.88,1a59e880-9061-4059-bdd6-8339371a8a72,Mike Leblanc,25,15.57
+2024-02-25,Linen Shirt,Shirts,4,126.78,b7136205-d9e6-41df-b9eb-14fab33aeefc,Thomas Gonzalez,18,2.82
+2024-05-21,Formal Trousers,Pants,4,46.76,17758ba9-ab7f-4a1a-b43d-583146bb2ce1,Anna Robbins,18,26.53
+2024-05-25,Chinos,Pants,1,21.67,9579c054-0718-4fe9-bd44-7b0bf3fa850b,Shane Carlson,18,8.95
+2024-06-29,Jeans,Pants,4,31.14,b0a4bd0d-d531-450b-92bd-bf5765d038c0,Donald Duncan,26,8.04
+2024-03-02,Maxi Dress,Dresses,2,43.88,64da60ce-6401-4dd2-b551-5b13e69d40be,Kenneth Mcintosh,20,16.62
+2024-08-29,Joggers,Pants,10,80.26,70935b71-fd4a-4797-b736-28518ef13e5d,Kathleen Smith,4,18.55
+2024-05-29,Jeans,Pants,3,87.93,17de5034-3a8b-4aad-be98-826c71b9b945,Lee Porter,6,6.55
+2024-12-07,Formal Shirt,Shirts,6,179.02,1541bd32-2abc-44f4-b52c-303880b718f8,Jacqueline Wilson,13,5.94
+2024-04-02,Joggers,Pants,6,46.5,9046fe68-0983-4861-96cd-6b65fd5a1f79,Dustin Flores,27,29.6
+2024-09-04,Linen Shirt,Shirts,2,96.5,dc88eb5e-b986-45d3-936c-114c50b60ce1,Franklin Smith,14,16.25
+2024-05-01,Cocktail Dress,Dresses,5,62.78,d6dc14d9-acae-48a2-ac5c-aa08b1078f98,Timothy Curtis,3,3.81
+2024-07-28,Cocktail Dress,Dresses,6,127.62,8c4a630b-4ff2-400c-bde2-aa5e80cebf71,Lori Hicks,13,3.15
+2024-03-25,Formal Trousers,Pants,7,101.99,6f0de39a-5626-405a-be3c-cd47f8d757cf,Jessica King,20,28.04
+2024-02-29,Cocktail Dress,Dresses,1,66.54,c2dfc00a-cda2-43a8-aa99-a921776225f4,Katrina Koch,20,13.12
+2024-06-14,Maxi Dress,Dresses,5,74.1,9caf49c3-df21-490f-ac5d-6afa8cd703e9,Jonathan Horton,26,5.52
+2024-05-19,Denim Shirt,Shirts,7,196.23,27aef765-9812-4983-bab9-12c5f7e4ac44,Kayla Turner,17,26.62
+2024-08-19,Linen Shirt,Shirts,3,152.12,5d141f00-d737-4329-aab7-47a299243871,Angela Boyd,5,19.32
+2024-10-30,Jeans,Pants,5,125.57,1f1e273a-9569-42fa-90c6-5245fd2bfebc,Patricia Gardner,28,4.74
+2024-08-21,Evening Gown,Dresses,4,106.53,a2180203-482b-4e53-be7b-f5283ce35286,Alexandra Howell,15,3.86
+2024-08-26,Denim Shirt,Shirts,7,143.91,b82a70ac-28b5-47db-97a4-7d6ca7922e2d,Colleen Higgins,13,10.93
+2024-07-26,Summer Dress,Dresses,9,48.74,430dc139-95c7-4a3d-bc66-1376933d09c8,Wendy Wilson,9,0.81
+2024-07-16,Cocktail Dress,Dresses,8,29.53,9d890349-4dcf-4c37-984b-7b2e5ea17ff3,Mark Ross,14,4.53
+2024-03-11,Linen Shirt,Shirts,3,67.34,459c3d95-20b7-4de7-90f1-35b1f2ab00ec,Aaron Allen,13,28.06
+2024-05-25,Casual Shirt,Shirts,8,74.09,26e8548b-cf27-49a6-bf41-7e7b839396b9,Lindsay Martin,0,20.05
+2024-11-30,Casual Shirt,Shirts,3,70.79,a93f60cf-c1dc-4380-bd32-ff18f562f700,Kayla Carr,30,8.77
+2024-02-20,Linen Shirt,Shirts,3,24.86,458c0ae7-2378-41c9-b3da-17bf9062850d,Peggy Hill,2,27.11
+2025-01-24,Cocktail Dress,Dresses,10,167.46,cd5b0ed4-1f4a-4341-8961-7266e44305df,William Parsons,15,15.25
+2024-05-18,Evening Gown,Dresses,10,81.6,48d2d2f6-a047-4ce3-aa46-4879e011ae07,Kristina Williams,19,15.86
+2024-09-06,Linen Shirt,Shirts,9,27.07,08e70833-aa96-4f1f-8f9d-a64c4a60c168,Jennifer Diaz,25,24.95
+2024-04-11,Casual Shirt,Shirts,4,72.8,5101491b-f379-47ef-9dde-bb8e87e821cd,Ariel Hamilton,5,10.82
+2024-12-23,Formal Shirt,Shirts,2,95.39,6bd65d30-eb05-4138-97fd-f12b53aafdae,Amanda Taylor,29,13.6
+2024-07-08,Cocktail Dress,Dresses,3,80.27,306a16b2-424e-4648-b98e-27e86a08b20e,Charlene Flynn,30,12.67
+2024-07-07,Maxi Dress,Dresses,10,72.38,2fc3e5fa-e2d5-4f4b-86d9-7dafd3abeb40,Michael Clay,8,26.43
+2024-08-19,Evening Gown,Dresses,10,157.78,f085d0cb-d627-4518-9372-af8971f4800f,Alexander Moss,0,26.46
+2024-12-10,Maxi Dress,Dresses,1,31.33,e89abbd7-b217-4eb6-9d70-90cf9f2bd973,Gavin Haney,14,22.11
+2024-06-13,Maxi Dress,Dresses,5,120.26,e69f6693-4296-445c-b459-56dad484dc6b,Bryan Taylor,11,11.34
+2024-08-24,Denim Shirt,Shirts,6,166.6,f786d0e3-412c-411f-94d4-1221f20369d0,Daniel Rasmussen,13,25.17
+2024-10-11,Denim Shirt,Shirts,3,196.5,4e8d84f7-f3e6-48ff-88c0-7801e69ac5fd,Madeline Davis,0,21.03
+2024-02-20,Casual Shirt,Shirts,7,157.67,000b32af-9985-43ee-90e1-c6501620ead9,Susan Moss,22,20.78
+2024-09-14,Summer Dress,Dresses,1,77.79,dbad9ca5-8db2-4af5-9306-c37c7dfe425a,Victoria Anderson,1,5.92
+2024-11-19,Summer Dress,Dresses,7,117.94,bdea60b2-5edb-4a24-8e32-2734037a3814,Angel Tanner,5,18.58
+2024-04-06,Cocktail Dress,Dresses,5,153.91,fd605e80-ddf4-40d4-a929-c074ae3359b7,Bryan Mitchell,15,18.49
+2024-10-13,Formal Shirt,Shirts,1,27.95,0a60ce52-c776-45b4-99a1-15c51c526d97,Sylvia Baker,25,11.01
+2025-01-09,Formal Trousers,Pants,1,23.78,b13de339-4f59-4093-b027-e97b8f1216bf,Claire Wilson,2,23.42
+2024-10-12,Maxi Dress,Dresses,2,50.28,58949ffa-82c2-4b02-868c-8a6e1fd0782e,Ann Parker,12,25.18
+2025-01-09,Joggers,Pants,3,127.29,52baf5fa-2fbf-4211-a5c8-b65543f378be,Matthew Torres,22,11.96
+2024-09-24,Summer Dress,Dresses,10,182.88,e2962bc6-a4c0-4947-a522-df051b6e61a7,Kimberly Wilson,19,21.91
+2024-02-23,Cocktail Dress,Dresses,2,181.16,e5704dd8-befe-4ffb-a4fb-99d5963609c3,Chloe Foley,25,0.65
+2024-10-31,Cocktail Dress,Dresses,8,136.47,fcd129e2-4b4e-42ab-bb8a-903b57941fdc,James Brown,21,13.89
+2024-03-29,Joggers,Pants,10,55.48,64eecad2-cd0c-460e-9d4e-53d2ed638304,John White,0,2.18
+2024-02-02,Maxi Dress,Dresses,4,168.86,603220a6-73c7-4485-b26c-0df3dcc828e9,Susan Jackson,17,4.7
+2024-05-06,Formal Shirt,Shirts,9,156.27,0c5b5d6b-75d7-488f-8942-8da745fa2d63,Laura Carroll,28,11.43
+2024-02-10,Cocktail Dress,Dresses,10,119.59,53889a5d-dd3f-4fd0-a9a5-f80028dd2bc6,Lisa Townsend,30,21.97
+2024-08-30,Jeans,Pants,4,51.51,ba258d6f-bec9-4ee6-965f-d34f36173a28,Michael Gilbert,7,11.64
+2024-06-26,Linen Shirt,Shirts,1,182.09,342a1ddb-52ec-4af4-8e4e-c0c4891af8be,Melinda Parker,1,1.89
+2024-12-21,Chinos,Pants,3,105.23,e89c6de9-7cfe-4abd-9e73-16fb9be809ae,Larry Herman,23,26.15
+2024-05-02,Evening Gown,Dresses,8,189.68,231bbe39-9d2b-41d1-84a3-ec87cd542bec,Michael Frye,19,25.13
+2024-04-10,Joggers,Pants,6,193.62,ffcce78d-e1f4-4510-b8ab-60b0eb15ad0d,William Cook,10,14.83
+2024-12-26,Evening Gown,Dresses,6,51.01,5d00e7f6-92df-4dd3-88da-0156787fb1e4,Ryan Jackson,11,17.23
+2024-12-27,Casual Shirt,Shirts,5,40.95,6e63aaa0-f367-490d-84af-e0046f3c67cb,Dr. David Williams DDS,23,8.34
+2024-06-21,Joggers,Pants,1,156.81,76e72ef0-e8c3-4f0d-bab7-3229149fc81a,Andrew Smith,4,4.81
+2024-03-04,Formal Trousers,Pants,6,185.35,c8f41f0d-db22-40b4-9145-e18ab2b6ab7b,Hannah Vargas,2,10.1
+2024-07-10,Cocktail Dress,Dresses,10,34.73,7dd5d12e-4061-41b6-a207-9bc7bcb91551,Regina Harris,30,5.1
+2024-06-30,Evening Gown,Dresses,4,85.14,c5810285-71d6-4e59-8ef8-3c46ffd7ac47,Samantha Sims,12,23.83
+2024-06-09,Denim Shirt,Shirts,2,128.29,e1c643eb-7d95-457c-a854-57e4d4fc6da9,Kevin Jennings,0,16.99
+2024-04-20,Cocktail Dress,Dresses,5,71.83,dac44c39-fc89-47bc-9183-91bf2882f7cf,Jordan Perez,6,27.39
+2024-05-06,Summer Dress,Dresses,8,44.79,2ec96990-e2e0-4b85-bed6-d4b735799c8e,Lori Odom,3,29.41
+2025-01-15,Chinos,Pants,8,195.5,196acc6a-7367-4633-959f-3d650db98b69,Melissa Zimmerman MD,24,27.24
+2024-06-04,Summer Dress,Dresses,2,132.31,64ab2eb2-b2f2-4062-a963-263c0162ec06,Thomas Simpson,21,8.13
+2024-02-18,Cocktail Dress,Dresses,4,70.78,2ea08ae3-03c7-4a67-b002-f65680c7a6f8,Catherine Morris,10,7.77
+2024-03-13,Summer Dress,Dresses,5,69.5,e1165e7b-7ff7-41ef-afa5-c613a5505f2b,Kimberly Smith,14,27.19
+2024-03-15,Maxi Dress,Dresses,6,181.07,e49f5c67-5b4e-4fd2-9919-3ed87cd91ef6,Marvin Collier DDS,11,24.48
+2024-09-06,Joggers,Pants,3,42.81,8b74f418-4d61-468b-92a5-20d1588fdf56,Christian Taylor,20,6.53
+2024-06-17,Casual Shirt,Shirts,9,110.21,bd192adc-0f00-47ec-871a-2d1218d8db04,Daniel Everett,29,24.98
+2024-10-12,Denim Shirt,Shirts,5,196.75,ab585455-ae3d-439a-910d-1bc47675bea3,Katherine Young,5,28.55
+2024-12-12,Casual Shirt,Shirts,8,87.37,02e0e549-ca22-48a5-b219-1bd41cfe1417,Hailey Harris,4,19.56
+2025-01-27,Cocktail Dress,Dresses,8,51.85,88cdc82c-293d-4dba-bc75-ba6ba2d6d86a,Judy Burns,5,26.75
+2024-09-07,Cocktail Dress,Dresses,2,160.14,da875b41-8119-46f6-bdf4-fbff038829d5,Michelle Schultz,10,10.78
+2024-08-31,Evening Gown,Dresses,10,140.35,4e9f9a18-a71c-439e-a650-127460e13100,Stacey Williams,4,22.73
+2024-11-03,Jeans,Pants,10,66.53,51c7ee3e-c9f1-41ae-a8fa-5e06db5294c9,Casey Davis,9,26.16
+2024-05-10,Chinos,Pants,6,75.19,03d49b76-6c06-4a50-b409-47e5fc2d631b,Lauren Perkins,25,25.75
+2024-07-15,Casual Shirt,Shirts,6,195.73,53cccc02-488b-4210-8209-e928e2a1e91b,Michael Martin,16,28.86
+2024-08-03,Evening Gown,Dresses,2,29.03,acf6a3fd-dbd4-428a-b788-6a6482eb3bed,Juan Hunt,19,22.78
+2024-08-19,Maxi Dress,Dresses,4,20.21,a55a3a06-22d0-430f-8815-eefa3c6d1cc1,Phillip Wallace,7,18.88
+2024-09-27,Cocktail Dress,Dresses,8,138.69,44decf48-1b61-44a5-a290-7b3f5f8af5de,Tracy Crawford,9,21.27
+2024-03-25,Jeans,Pants,8,153.87,9cd27d50-c539-4d2d-9608-4b6a802e20b4,Richard Moreno,20,28.86
+2024-07-14,Formal Trousers,Pants,5,191.26,a5449cf3-1070-4fe9-ae58-febf14b47491,James Kelly,7,2.71
+2024-02-14,Casual Shirt,Shirts,6,168.86,5cbfbf4f-d7a5-49c8-bd44-b1d6c8753458,Jason Woodard,0,20.0
+2025-01-17,Denim Shirt,Shirts,1,125.25,546eeb7c-0e02-4997-ad58-7c548a193031,Derek Day,9,2.0
+2024-02-20,Evening Gown,Dresses,4,52.51,7e5bb355-f5ea-476b-b292-08ec27f9b49b,Michael Thompson,10,22.57
+2025-01-14,Jeans,Pants,4,47.64,9e50c8ea-e79e-4452-aa5a-72edf2d8e520,Nancy Smith,12,23.01
+2024-03-16,Formal Trousers,Pants,9,170.78,9ed3b01d-4540-4abe-9a8c-853215043c91,Douglas Perez,24,5.07
+2024-07-23,Denim Shirt,Shirts,5,97.04,f92cbdd3-5621-406f-8c70-66a9cb339ba0,Dennis Gilbert,16,10.47
+2024-02-24,Formal Shirt,Shirts,2,93.45,24eed7e1-8c4e-403a-9fd6-5c7f2b88778a,Stephen Hill,30,4.23
+2024-03-26,Evening Gown,Dresses,5,135.45,509e2582-5b24-4ac3-8607-a00df377f084,Karen Atkinson,23,6.37
+2024-07-14,Formal Trousers,Pants,2,188.5,a726c34d-7e5f-4748-9f35-8e922414bbfa,Ryan Sutton,15,15.71
+2024-07-11,Evening Gown,Dresses,9,41.57,509ca46c-f42c-4083-ae3d-ef6e1abd4ce8,Pedro Grant,9,13.82
+2024-11-10,Formal Trousers,Pants,1,142.74,945b39a0-78d0-4fee-bed0-d1c318eeb573,John Cross,5,2.21
+2024-07-24,Joggers,Pants,7,198.6,93021f8c-c101-4cc0-877b-8825be7b2487,David Brooks,22,8.08
+2024-08-12,Joggers,Pants,1,161.45,3d16c9b1-b5af-46db-9399-e5694200e3d0,Shawn Matthews,14,29.72
+2024-04-02,Maxi Dress,Dresses,5,72.32,637cb775-b1f4-4a9c-86f0-c8e6db8852e7,Tyler Smith,21,22.53
+2024-06-10,Maxi Dress,Dresses,4,170.18,29bad386-d518-4351-beb8-63c5b3af0dc0,Martin Bryant,20,0.34
+2024-02-07,Maxi Dress,Dresses,6,23.61,10bfb966-f333-4e1e-8ba6-e507e2612d85,Jacqueline Gonzalez,5,16.85
+2024-03-01,Summer Dress,Dresses,7,129.97,d63e5b7f-6340-4c11-8d9c-914fb9871586,Barbara Adams,18,11.55
+2024-09-19,Summer Dress,Dresses,9,102.46,a9826ef3-1870-44fb-82f5-393a6e83e3ed,Daniel Nguyen,6,14.27
+2024-07-08,Jeans,Pants,3,25.87,c00a1ce3-a713-457d-bc18-70fd824dd922,Michael Jones,10,0.93
+2024-07-14,Formal Trousers,Pants,10,162.83,6a5565f3-8016-4eed-855e-b321250dbbef,Samuel Lara,24,3.54
+2025-01-06,Denim Shirt,Shirts,10,162.59,70983186-2f3b-409e-9726-e58068e48052,David Sherman,3,21.28
+2024-09-24,Formal Shirt,Shirts,1,167.52,7dd2a30a-1ee2-437d-8ec4-b911e1690c66,Brian Turner,6,3.55
+2024-10-09,Joggers,Pants,3,90.06,ccf51d33-0257-4bc9-b36a-ba1455a2248d,Ashley Cabrera,15,29.38
+2024-12-06,Maxi Dress,Dresses,9,150.92,f32e686d-f886-49ba-a60f-8a2db2bda0d3,Troy Leach,15,21.54
+2024-05-07,Summer Dress,Dresses,5,162.31,0068904c-9b0b-4158-a508-787a29073930,Cody Lopez,29,13.71
+2024-06-16,Chinos,Pants,6,186.51,dd602db8-e410-4416-8f4e-d1af340097c9,Tonya Maxwell,12,10.99
+2024-03-07,Formal Trousers,Pants,8,116.72,aabf8a2c-8d11-4a44-826c-f3a0475a0e05,Terry Haney,1,26.66
+2024-04-06,Denim Shirt,Shirts,3,59.08,73e0d4b6-d3d0-4b6a-93d6-b95c04a2c65e,Benjamin Lynch,22,16.74
+2024-06-25,Jeans,Pants,2,59.37,062246b8-e121-4e57-83eb-271134416994,Grant Allen,14,10.32
+2024-03-23,Casual Shirt,Shirts,10,95.01,a6cdf629-f4a8-4e3d-9797-13b4f4ca249e,Todd Chandler,26,22.99
+2024-10-05,Maxi Dress,Dresses,1,164.5,189f5c39-6703-45ee-b06b-113f5313b8ea,Justin Carter,19,11.51
+2024-07-31,Joggers,Pants,2,173.74,7a278322-eb49-40fb-9dfb-7a49b649b3e3,Alexandra Owens,19,9.23
+2024-09-11,Cocktail Dress,Dresses,3,74.11,c4d03063-4ae8-4c51-b780-c9fb0b4645c0,Jennifer Olson,8,9.37
+2024-11-21,Formal Trousers,Pants,6,31.25,4b7d4af5-c4c0-4a65-8c8f-93c293536a31,Kayla Rodriguez,1,2.07
+2024-04-15,Linen Shirt,Shirts,3,25.54,ba82f6e0-4130-4b9c-95b5-ee4400937393,Karen Dunn,21,14.96
+2024-11-25,Denim Shirt,Shirts,5,75.17,60daa422-36b1-4b7b-87b8-0c75ec22259e,Renee Estes,9,10.89
+2025-01-16,Denim Shirt,Shirts,2,71.56,2500928d-0fb9-4a55-baa7-5dd405529684,Lisa Davis,23,24.76
+2024-02-20,Cocktail Dress,Dresses,9,162.02,6cdf20f9-d28e-4902-bcf2-d82941b6bb52,Juan Mora,7,17.56
+2024-04-12,Summer Dress,Dresses,9,53.73,2e6a62ff-b215-4958-9dd7-b3445eaece0d,Darrell Richardson,13,21.41
+2024-02-10,Maxi Dress,Dresses,6,46.34,94eb3aaf-cb3e-449f-a8eb-51e64a27a157,Amy Valentine,2,18.2
+2024-09-22,Linen Shirt,Shirts,8,95.35,f125fabc-d0ce-477b-a189-9beb691c5675,Lauren Gibson,16,20.1
+2024-05-07,Chinos,Pants,2,179.58,ef1da6e6-ce33-4d61-a1f6-74f0dc6fb265,Jacob Patel,21,2.28
+2024-03-26,Summer Dress,Dresses,3,79.62,9583060f-1cf3-4ad4-983a-9073449a54fa,Tanya Burgess,12,12.82
+2024-08-15,Formal Trousers,Pants,10,150.58,c8e2b5d5-071a-4934-b13d-b4559c36e452,Rebecca White,7,6.33
+2024-03-07,Cocktail Dress,Dresses,4,169.49,cfcb0da1-fe61-46eb-80c2-a3eb2cc19417,Christopher White,7,19.84
+2024-05-12,Evening Gown,Dresses,5,196.84,6a7c52d1-f1b6-4631-b75c-13392bf32d3e,Jennifer Bryan,1,15.53
+2024-12-28,Summer Dress,Dresses,8,108.28,aa75f707-b452-430e-9a5f-9a3de4ccca60,Daniel Hamilton,21,4.63
+2025-01-09,Chinos,Pants,1,147.29,9e8c9335-7186-4c1e-9038-685bfc0dc42f,Donald Watkins,0,25.96
+2024-09-04,Cocktail Dress,Dresses,2,75.15,1fe89901-42d0-4d0e-8a75-1d11d70cab99,Miss Lisa Ford DVM,0,2.6
+2024-02-21,Evening Gown,Dresses,8,129.55,746dbe5f-f920-41e8-a941-322f7bd2a59d,Brittany Williams,18,4.44
+2024-06-18,Casual Shirt,Shirts,9,50.54,ce4487a7-3b98-4a1d-9346-e8b79031c153,Rachel Middleton,21,3.49
+2024-10-28,Denim Shirt,Shirts,7,45.34,048a412c-94fe-4285-a14e-3cdf736ca7f7,Susan Ortiz,1,7.81
+2024-10-17,Evening Gown,Dresses,1,42.16,9f066fca-db47-422a-a854-b3a314dfce55,Dennis West,20,7.07
+2024-04-09,Jeans,Pants,3,177.99,b5d411a4-676d-4d7e-a6d3-3d4b76b5f58c,Cheryl Cannon,18,0.65
+2024-06-15,Evening Gown,Dresses,2,43.5,bba830cd-6d01-4ca9-89e7-cc4ee87a166c,Angela Williams,27,15.76
+2024-04-15,Formal Shirt,Shirts,3,89.74,ec532073-270c-427a-bd21-6a1ca2065dd3,Kelly Burch,19,15.08
+2024-11-20,Cocktail Dress,Dresses,2,144.35,dfc554c4-f799-41ea-b071-725389dcdafe,Daniel Ferguson,17,9.29
+2024-09-24,Evening Gown,Dresses,2,195.03,17f2129d-5c14-49f3-97c1-4da3a809034c,Stacy Andrews,13,13.76
+2024-11-12,Joggers,Pants,4,141.37,a8e17056-a26a-474f-9aca-b80feccfa8b5,Robert Pham,25,12.23
+2025-01-17,Jeans,Pants,5,192.06,b7b20560-814e-4c33-8b0a-55113fa34fc9,Brian Marshall,0,14.45
+2024-09-09,Denim Shirt,Shirts,5,69.04,45a11314-a764-4e12-9c19-4cfc13eec6e6,Joseph Shelton,23,6.86
+2025-01-26,Denim Shirt,Shirts,8,87.87,19b2c716-4928-4bb1-9448-892cf4fc697d,David Hubbard,30,21.03
+2024-07-29,Maxi Dress,Dresses,6,106.68,61eee089-0838-49ce-a4e2-a0abba05e030,Bobby Beard,18,28.7
+2024-06-27,Evening Gown,Dresses,7,111.78,79934684-dd6b-46a3-b055-a7c672342faf,Debra Dixon,14,22.82
+2024-03-11,Cocktail Dress,Dresses,9,38.08,73cce57a-1758-4e29-94de-1ab2f59cc025,Mark Gordon,17,28.11
+2024-02-01,Formal Trousers,Pants,6,174.09,8819ce7d-f1df-46ba-be48-8199bcccd516,Willie Ryan,3,18.34
+2024-09-21,Chinos,Pants,10,53.52,58c28345-390e-4cf5-8a4b-c9f2e27cef85,Haley Cain,28,5.23
+2024-10-04,Evening Gown,Dresses,4,84.22,4478a067-355d-49a3-ada8-72f77a89228b,Allison Peters,1,19.11
+2024-12-30,Evening Gown,Dresses,7,41.02,5bb41e6d-f1e6-4555-8825-6aefbe45b146,Daniel Davis,19,10.5
+2024-04-19,Linen Shirt,Shirts,1,121.39,dd42785f-83cc-4e11-922d-3b073b447a25,Alexander Pearson,4,25.54
+2024-02-12,Denim Shirt,Shirts,4,53.89,7f419f40-579e-458e-9eae-6633009940fb,Thomas Quinn,17,22.64
+2024-02-22,Formal Shirt,Shirts,9,26.7,30658c43-faaf-4322-8e66-4095d060c827,Rachel Hill,1,15.77
+2024-08-04,Linen Shirt,Shirts,8,110.34,fca2fec2-d40c-4a06-ad5e-5a3d27980abb,Melissa Howard,25,5.42
+2024-04-14,Chinos,Pants,10,118.77,28a185fa-87bc-47d4-9164-c9fc0ca3dcd2,Katelyn Young,5,26.89
+2024-12-12,Chinos,Pants,3,119.32,1f3e2e3c-ba37-446b-ba2d-ba0960350ed0,James Brown,25,2.25
+2024-05-30,Casual Shirt,Shirts,3,190.64,62fcecb4-afe3-4403-8585-e8a9a77c0d0b,Brittany Rodriguez,1,25.22
+2024-08-01,Summer Dress,Dresses,2,127.08,914d981a-d57c-4c2e-831f-b109cff920b4,Shaun Savage,19,6.86
+2024-03-26,Casual Shirt,Shirts,4,102.48,41bcc13b-3e54-486a-98d2-461e676038a3,Karen Crawford,25,10.74
+2024-08-27,Linen Shirt,Shirts,10,138.14,aac868bf-acc9-4d2d-9c0a-e37ae26a39a1,Jeffrey Kim,16,3.88
+2024-05-01,Maxi Dress,Dresses,6,155.35,9a03f0bb-4c67-462b-885b-a5f1dd638b0d,Theresa Johnson,6,19.56
+2024-06-17,Formal Shirt,Shirts,2,154.46,e45dc235-fc67-4f4d-892d-884f40200a93,Jeremy Andrade,4,9.84
+2024-08-19,Linen Shirt,Shirts,10,72.36,86743578-7c83-4436-ab10-7e9d3a0ba328,James Moreno,18,2.94
+2024-12-10,Evening Gown,Dresses,3,120.21,75650298-919d-4638-b001-bd260c49e3a4,Timothy Stephens,20,28.46
+2024-08-16,Cocktail Dress,Dresses,4,109.48,7a544577-3bee-4875-ab51-ebb909ec64f1,David Ramirez,22,23.91
+2024-11-02,Formal Shirt,Shirts,6,68.67,22ae21f3-6558-40ae-9926-13b7d091a27e,Penny Sparks,13,23.4
+2024-11-19,Joggers,Pants,4,192.26,5f4623d7-00eb-4184-b97e-6ec3d035b011,Janet Cole,13,0.28
+2024-06-04,Denim Shirt,Shirts,5,122.77,da45a73f-5939-4acb-b105-4cd429dd5598,Adam Reed,22,21.3
+2024-06-21,Summer Dress,Dresses,6,158.81,109b4cc0-f9f8-4337-a955-c88c0dec6f30,Kathy Cox,7,21.13
+2024-09-14,Summer Dress,Dresses,1,45.53,96b8c883-a11c-474a-80e8-6bd4a4737f73,April Thomas,3,25.81
+2024-07-04,Maxi Dress,Dresses,9,169.36,f2ca0312-27a7-4e99-8ddb-ca956107e933,Brian Ortiz,4,15.04
+2024-11-23,Evening Gown,Dresses,9,79.89,24520928-e16f-4cd0-87f9-46e768d54e13,Angie Arnold,24,23.54
+2024-10-16,Jeans,Pants,6,145.57,5477f522-24fe-4ec1-8c5b-2df47a628172,Alice Sweeney,22,21.53
+2024-11-24,Summer Dress,Dresses,4,89.09,14553a3a-3962-47dc-b31a-3f46ad8877f2,James Mccoy,12,17.26
+2024-09-10,Casual Shirt,Shirts,10,199.19,f29cb010-ef23-4662-a91c-9f66646ae8ae,Ruben Donovan,1,26.8
+2024-02-13,Evening Gown,Dresses,9,168.61,b7117047-3450-461f-8184-4f3f252a6d4e,Tammy Dillon,25,21.39
+2024-10-29,Jeans,Pants,9,86.24,c3fb1c53-fd80-4f69-9fa5-f1f7dfbd2e4c,Eric Welch,0,25.51
+2024-05-27,Joggers,Pants,8,182.22,79f3de18-2e78-4f98-be58-f9a8249f981d,James Hardin,13,4.88
+2024-03-17,Jeans,Pants,3,93.05,a0c42c5e-cead-454e-b9a0-5b925cb8c0d2,Vanessa Cohen,3,28.49
+2024-08-16,Casual Shirt,Shirts,1,81.2,766a5cb8-ec87-4292-9021-246723ac2c6e,Terry Martinez,27,17.19
+2024-07-29,Maxi Dress,Dresses,2,156.94,f160a7be-7443-4f1d-a67e-1feee00ef405,Christopher Villarreal,28,22.51
+2024-08-03,Jeans,Pants,6,156.32,ea882d7a-7914-4faf-bb11-2d8d6bc8fb6b,Valerie Henry,7,29.5
+2024-03-19,Jeans,Pants,3,188.74,341e9578-6e14-4a86-b2c6-0aa8c34f44c4,Kimberly Nunez,15,12.84
+2024-06-16,Joggers,Pants,3,178.3,85f225d9-994d-41f9-a749-b3ad34955756,Bryan Mitchell,7,8.74
+2024-03-27,Formal Shirt,Shirts,9,47.53,1bdf139d-4dfa-44e1-b3a5-eb98d048b315,Brandon Singleton,29,13.21
+2024-11-06,Maxi Dress,Dresses,9,127.99,0b156547-f28a-4a9a-8965-5cdda3541503,Courtney Mcdonald,1,13.89
+2024-08-19,Summer Dress,Dresses,5,94.37,4b1fd56b-e477-485d-8214-69c0508108bb,Benjamin Bird,11,15.83
+2024-12-29,Denim Shirt,Shirts,10,120.36,dcc10ff3-1aa8-4d32-939d-8da980daa579,John Gonzalez,1,26.23
+2025-01-25,Joggers,Pants,1,182.04,2c04d478-9185-4e03-a375-15820201dc9f,Cynthia Faulkner,15,26.61
+2024-11-21,Formal Trousers,Pants,1,175.77,90798e82-d81b-4b8b-9831-e716f29d2e75,Morgan Summers,22,1.7
+2025-01-26,Denim Shirt,Shirts,10,49.71,d5e6fa51-d427-4737-b98b-50729950e745,Caitlyn Baker,18,25.59
+2024-03-06,Evening Gown,Dresses,2,95.83,9ee0ab67-6a34-4e1e-a1ae-801456d6224e,Tommy Matthews,25,12.36
+2024-07-18,Summer Dress,Dresses,4,143.75,5affbbbe-fdc7-4634-9b35-a733b8983443,Jesse Campbell,10,20.22
+2024-05-23,Formal Shirt,Shirts,7,30.43,6b65cc78-3bf1-4338-8819-3f88d75cdd74,Mark Griffin,25,28.94
+2024-03-06,Denim Shirt,Shirts,2,140.77,9685a601-59cd-403d-90fb-14a7da3a1241,Erin Mills,1,27.03
+2025-01-06,Summer Dress,Dresses,10,120.43,226654e2-7f0b-4e75-a064-37378ebdf337,Mrs. Roberta Garcia,18,17.19
+2024-04-11,Jeans,Pants,3,64.58,89a1eaaa-6dd1-4f11-a90e-b30c3a968dfd,Monica Lyons,0,24.39
+2024-03-16,Joggers,Pants,10,144.94,6f1db3c0-6ce5-4455-afa2-dd0c9e148489,Melissa Thomas,17,24.32
+2024-09-28,Evening Gown,Dresses,3,128.38,f213ada2-e752-4c9f-a8a8-1e02429ae4c1,Janet Morgan,17,14.26
+2024-07-26,Summer Dress,Dresses,9,111.28,b233dbb1-48b0-4d2a-9f3d-6093c83c1b23,Alyssa Parker,25,5.91
+2024-05-14,Formal Trousers,Pants,8,39.55,156d5d2d-1396-4af9-8239-6511f4d33370,Patrick Wall,28,21.37
+2024-10-21,Linen Shirt,Shirts,3,129.01,1bbf40d0-ab34-47d0-8279-5fce5f466c64,Amy Logan,5,20.73
+2024-03-04,Summer Dress,Dresses,6,197.06,fa3d63da-112d-4aa1-9271-451d44381835,Nancy Brown,30,15.99
+2024-05-07,Evening Gown,Dresses,8,46.46,fa29a1e5-a641-4419-ae1b-8f267e03c128,Zachary Smith,13,13.98
+2024-08-01,Formal Trousers,Pants,8,49.58,c1d1ac7a-8340-432b-a946-05ebdf20b5cf,Mrs. Kelly Brown,11,15.11
+2024-03-09,Maxi Dress,Dresses,5,87.39,1bf46dc6-9016-416e-ae1b-9cfb542b3ab9,Barbara Eaton,20,6.16
+2024-06-23,Formal Trousers,Pants,10,134.53,822bc1aa-1512-4fb6-be96-b76b2903ab1a,Michele Martinez,23,1.3
+2024-03-13,Joggers,Pants,3,115.74,d0ebcb88-e5a4-4633-b9ec-4ff7ee29568c,Todd Gonzalez,16,19.12
+2024-05-02,Evening Gown,Dresses,5,136.7,27227b81-fbc2-4c35-a9b7-bc1d1fb42b56,Jeremy Everett,25,9.91
+2024-10-26,Chinos,Pants,3,42.11,473b76f8-1517-4aa7-b908-98eb2cce5922,Preston Espinoza,5,20.9
+2024-12-13,Chinos,Pants,10,180.63,8f69994d-841d-441d-a07a-a80546f3587a,Richard Salinas,4,17.43
+2024-06-26,Casual Shirt,Shirts,6,84.76,691d93d3-4533-49d8-bdbc-f1fc8524e24f,Justin Kelly,22,17.49
+2024-07-01,Evening Gown,Dresses,4,164.27,2d281e5c-9cea-4689-86fa-3e006c06aa7c,Mary Baker,16,28.87
+2024-04-03,Summer Dress,Dresses,6,197.99,1bbd5064-1978-4605-b47b-ecd63ba7fefc,Marc Anderson,26,28.38
+2024-08-26,Cocktail Dress,Dresses,10,116.68,b17caa8c-1ec0-485e-9c92-2d80f264d90c,Gloria Avery,30,25.53
+2024-04-13,Denim Shirt,Shirts,6,56.81,11570b94-3868-4101-9dea-8ac77e65a0cd,Teresa Reyes,22,7.87
+2024-02-29,Denim Shirt,Shirts,10,94.8,bd8ea23e-6d2c-43e6-baba-162a3f82e06c,Brianna Howe,23,18.85
+2024-05-16,Joggers,Pants,5,57.72,6e9341f9-d4b4-4933-947f-012cdd93a8b7,Thomas Copeland,11,4.75
+2024-12-09,Evening Gown,Dresses,2,62.82,3e4a1e85-e345-4297-ac98-53f4fa60e0c4,Nicole Vega,13,1.12
+2025-01-13,Summer Dress,Dresses,4,122.61,ed1f5ffe-eccd-4359-b96d-eaac6149b5db,Nicole Garcia,12,20.73
+2024-08-19,Chinos,Pants,5,54.73,8904b59b-40a6-4b74-843c-c925937ddd23,Taylor Rodgers,26,6.96
+2024-06-15,Cocktail Dress,Dresses,2,145.69,ca58cda0-d2d7-42bc-8091-c435b440e750,Luis Torres,10,4.17
+2024-07-24,Evening Gown,Dresses,3,63.79,90536b64-9f3e-4ad4-8de2-3a91426f314d,Taylor Dougherty,19,0.87
+2024-06-13,Jeans,Pants,7,131.76,fa7fcc86-21df-4047-9fc0-9c0919ec0165,Sara Thompson,28,16.29
+2024-05-04,Casual Shirt,Shirts,1,116.49,547527e7-5e46-4a24-ba70-ba5243a3f163,Cody Kelly,18,27.31
+2024-11-15,Summer Dress,Dresses,7,45.75,c4afd88d-20a0-44cf-8136-2a893217577d,Timothy Nguyen,5,21.29
+2024-06-25,Linen Shirt,Shirts,2,155.43,a7711b8c-9088-4ceb-8994-53361b76a4ec,George Munoz,15,23.49
+2024-07-12,Cocktail Dress,Dresses,6,49.09,7fac5d59-3bd4-4cb8-89a5-1c65e028727b,David Morton,13,0.28
+2024-11-06,Formal Trousers,Pants,1,46.2,84ab653d-ecfa-4fb7-9153-bd5c6e521fc3,Antonio Jordan,26,0.95
+2024-11-01,Formal Trousers,Pants,6,61.77,1e2a95c1-dda0-4aa6-86e2-5992879dba8f,Logan Hayes,2,19.02
+2024-12-22,Summer Dress,Dresses,9,187.59,a250cae1-691b-4509-8679-fc337d5e4292,Kenneth Stone,25,14.61
+2024-02-07,Maxi Dress,Dresses,10,73.02,d3821725-ab68-420a-94a9-4e8481eeda86,Jacob Black,25,15.1
+2024-12-22,Linen Shirt,Shirts,8,71.16,d5be785a-26a3-489c-a069-6213abdd15e9,David Archer,9,2.46
+2024-05-26,Summer Dress,Dresses,8,97.15,69b38b71-e15b-414b-8d49-09dc8bcf6718,Gabriel Edwards,15,20.31
+2024-06-20,Formal Trousers,Pants,4,74.1,0a878e69-f2a3-48d9-97e4-dc2c81858c9f,Richard Gonzalez,14,27.33
+2024-10-19,Casual Shirt,Shirts,1,70.86,0898e189-5105-4d16-9136-606d8ea8a6b3,Ashley Perkins,23,14.79
+2024-12-27,Jeans,Pants,9,39.67,40718ae8-6b69-48d7-be65-6515a9d08345,Austin Richardson,30,19.99
+2024-12-30,Evening Gown,Dresses,2,163.35,74d7f8b4-0d89-4643-93af-2f5e32010685,Adrienne Welch,3,19.18
+2024-09-02,Evening Gown,Dresses,9,116.0,7d030777-1af9-4e17-a582-323e0f462ea8,Marcus Benson,23,24.23
+2024-10-11,Jeans,Pants,5,188.79,9f983edb-1b7c-483e-a177-3d1e629bef62,Brian Rodriguez,28,2.21
+2024-02-24,Evening Gown,Dresses,2,120.77,5a2a2cbb-5648-4006-b212-f8708b596642,Lindsay Allen,16,20.14
+2024-07-06,Formal Shirt,Shirts,8,135.78,72217a8d-89e4-4f8d-b709-012a217f10c9,Joseph Miller,16,4.7
+2024-11-02,Denim Shirt,Shirts,9,169.04,c0f1f62f-80d3-465c-8813-01e1292cd8a1,Barbara Baxter,19,25.81
+2024-05-23,Formal Shirt,Shirts,8,102.42,84572e7b-0686-492e-8064-46cb2d64423c,Heather Moon,6,28.77
+2024-11-24,Joggers,Pants,7,89.0,dbc6d115-9089-41cf-913d-540b61e5eb77,Angela Alexander,0,15.4
+2024-07-15,Evening Gown,Dresses,1,111.44,0aa481e0-bea1-417e-af05-2fc53bd228f3,Daniel Jimenez,7,28.99
+2024-06-09,Linen Shirt,Shirts,6,27.85,c1fd17f9-cfa5-4672-9c0a-c9781ab4a0e7,Dr. Daniel Armstrong,28,15.77
+2024-02-02,Summer Dress,Dresses,7,138.26,7c8079a9-f2cd-469b-bab8-ac6038542653,Travis Sharp,11,6.7
+2024-03-31,Evening Gown,Dresses,2,22.87,14166741-0a82-4446-9aa3-f791dd7108cc,Henry Peterson,28,10.19
+2024-08-09,Formal Shirt,Shirts,1,41.65,b227c27b-6708-442f-b52b-0f68dea8f98d,Margaret Weber,2,20.51
+2024-12-02,Evening Gown,Dresses,2,168.48,26b5f752-7ba6-4728-ba8b-14b8cfc5d5ac,Justin Franklin,23,14.19
+2024-04-01,Denim Shirt,Shirts,7,166.04,c3a28195-3b20-490b-bf0b-d85976c1af31,Jerome Morales,14,28.66
+2024-09-02,Linen Shirt,Shirts,9,24.67,84ca8ec9-700f-45b1-9644-58bca8d83cc8,Brittany Clark,4,22.43
+2024-07-18,Linen Shirt,Shirts,6,116.37,c2da4808-e4dd-4c01-adff-07aa186b0436,Scott Lara,4,24.73
+2024-08-07,Maxi Dress,Dresses,1,127.32,d1b842fa-2b23-4cba-bd17-245728fd093a,Emma Burns,21,12.08
+2024-08-07,Chinos,Pants,1,118.06,3a1f5ba1-8848-4db8-9ab2-db5b5c982b59,Mark Griffith,27,21.92
+2024-03-23,Casual Shirt,Shirts,3,114.27,ec6e60d7-2204-451b-96a3-6b9be6e245d2,Taylor Anderson,7,17.41
+2024-03-02,Maxi Dress,Dresses,8,198.8,3716d73f-0337-4ac8-b804-e467bbfe1c59,William Nelson,18,10.42
+2024-08-10,Formal Shirt,Shirts,8,181.6,5f35f8e4-c8da-4dfd-8875-bce66112bc64,Ryan Taylor,8,22.92
+2024-11-22,Chinos,Pants,5,103.35,41ef4c31-c0af-4861-ba61-944e885bef2d,Mark Jones,1,7.7
+2024-12-20,Linen Shirt,Shirts,7,116.27,373145a0-d23f-4156-a7f5-e072ace32965,Amanda Castillo,17,25.24
+2024-07-14,Joggers,Pants,1,158.18,7b5dad03-ed58-4077-8266-f21832c94086,Meredith Knight,24,15.72
+2024-11-23,Casual Shirt,Shirts,6,185.9,516c0647-c3b4-47e0-843c-3ff6865baad1,Kayla Morris,25,10.24
+2024-04-24,Jeans,Pants,1,56.1,7557a5e3-e9bb-4acd-bab9-33fa13664755,Meagan Brown,29,6.9
+2024-02-05,Jeans,Pants,9,70.08,90e28917-589a-4a10-aa2e-1160b8d853e9,Bill Mendez,8,25.64
+2024-04-11,Chinos,Pants,1,106.89,64814e30-ea39-41c1-8cda-ef1b31bf7772,Mary Manning,20,3.79
+2024-10-15,Jeans,Pants,4,164.61,55cb8fc5-3ab1-48cc-8d0f-0e58532d1066,Casey Townsend,13,22.64
+2024-02-20,Summer Dress,Dresses,1,146.61,64ea3cb6-8423-4c14-9e28-2762f43aef7e,William Stevens,27,6.0
+2024-12-10,Formal Shirt,Shirts,9,69.75,0e8b94be-177c-4d87-b707-8618bb69d500,Scott Clark,8,2.35
+2024-06-14,Joggers,Pants,4,116.27,aca87619-2976-402b-b9b1-bead8df8d026,Scott Kennedy,2,6.97
+2024-05-05,Linen Shirt,Shirts,3,23.67,e24417c1-e350-49c8-87ba-a0b9042b54ff,Melanie Robinson,9,20.38
+2024-07-14,Chinos,Pants,10,84.34,51d9dfec-1539-48c0-8eb0-a5339fce921b,Maria Nunez,29,21.63
+2024-11-12,Maxi Dress,Dresses,8,195.59,6dac11be-b0cd-49e5-8180-a344810e2fcc,Sandy Hartman,9,11.73
+2024-03-19,Casual Shirt,Shirts,1,170.24,b4728e0f-c89a-4739-8c5b-001c06a47254,Jon Holloway,8,1.53
+2024-10-03,Joggers,Pants,8,75.07,a80567f5-a462-4ec6-add7-5775710607e8,Jessica Mcdonald,8,3.12
+2024-06-29,Summer Dress,Dresses,1,174.46,485370fa-d71b-4cba-8b0f-0d5ee3c5b3e9,Vanessa Ward,27,29.98
+2025-01-26,Formal Shirt,Shirts,1,39.62,b548661c-113a-4e81-a140-931a9b48dc28,Amber Gray,3,29.45
+2024-07-23,Cocktail Dress,Dresses,7,81.32,cb0b36fa-367f-4a56-b0aa-c51ed640699f,Joshua Fisher,8,12.31
+2025-01-19,Summer Dress,Dresses,2,190.78,e7a8b25b-15b8-45bc-bae2-6495bbed395c,Brandi Espinoza,19,24.84
+2024-10-24,Linen Shirt,Shirts,10,65.56,f2cf814e-e82d-48d1-9ae3-7216c4d92ce4,Dawn Lewis,7,22.13
+2024-04-16,Cocktail Dress,Dresses,1,169.98,5ddf68a2-2443-4bc5-a9d2-e3bf8aabbf01,Emily Johnson,7,7.6
+2025-01-07,Jeans,Pants,8,199.97,d88a4fd5-c110-416b-bb98-71872a12571f,Brittney Vega,3,3.97
+2024-04-20,Maxi Dress,Dresses,6,63.89,7836133b-ef90-4487-a394-47bc701b0496,Lisa Stewart,2,27.41
+2024-05-21,Joggers,Pants,7,20.01,51b86c59-bd65-456b-ac11-41d0f9b8b29b,Jennifer Henderson,2,13.57
+2024-11-04,Joggers,Pants,1,76.92,c7e6c483-a052-4ef3-8654-374a0440fdc8,Marc Horton,19,28.23
+2024-12-23,Evening Gown,Dresses,6,52.8,9ddcf5cc-8963-4cbf-8528-32620ad1d49c,Dale Davis,19,27.46
+2024-07-27,Linen Shirt,Shirts,8,47.63,3a36a5ff-1724-442b-af46-4cbb19b07b4f,Mercedes Harris,28,1.4
+2025-01-07,Casual Shirt,Shirts,7,70.93,f1466097-77a4-4662-b09c-6eee659d3cd2,Brittany Thomas,3,21.48
+2024-03-17,Jeans,Pants,7,115.81,c83388c2-bec0-4332-925a-44316cba7367,Nancy Stein,26,10.83
+2025-01-16,Denim Shirt,Shirts,6,113.57,c8546026-c5a0-483a-9e96-9d79c8c721ca,Kristin Wong,20,3.99
